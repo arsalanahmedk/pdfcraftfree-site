@@ -514,7 +514,7 @@ dialog.legal .close-row{display:flex;justify-content:flex-end;margin-top:14px}
             <input id="searchInput" type="search" placeholder="Search tools — try “merge”, “word”, “convert”, “ocr”, “heic”…" aria-label="Search tools" />
           </div>
           <div class="hero-ctas">
-            <a class="btn btn-brand btn-lg" id="heroCta" href="#tools" onclick="goHome(event,'tools')">Browse all 26 tools</a>
+            <a class="btn btn-brand btn-lg" id="heroCta" href="#tools" onclick="goHome(event,'tools')">Browse all 27 tools</a>
             <button class="btn btn-ghost btn-lg" onclick="location.hash='#/tool/universal-converter'">Open the Universal Converter</button>
           </div>
           <p class="hero-reassure">Free forever · No signup · Your file never leaves this device</p>
@@ -525,7 +525,7 @@ dialog.legal .close-row{display:flex;justify-content:flex-end;margin-top:14px}
             <span class="stamp" aria-hidden="true">NO UPLOAD</span>
           </div>
           <dl>
-            <div class="t-row"><dt>Tools</dt><dd><span class="mono">26</span> — all free</dd></div>
+            <div class="t-row"><dt>Tools</dt><dd><span class="mono">27</span> — all free</dd></div>
             <div class="t-row"><dt>Files uploaded</dt><dd><span class="mono">0</span></dd></div>
             <div class="t-row"><dt>Files stored</dt><dd>None — memory only</dd></div>
             <div class="t-row"><dt>Signup</dt><dd>Not required</dd></div>
@@ -681,7 +681,7 @@ dialog.legal .close-row{display:flex;justify-content:flex-end;margin-top:14px}
     <section class="block" id="faq">
       <h2>Frequently asked questions</h2>
       <details class="faq"><summary>Are my files really not uploaded?<span aria-hidden="true">+</span></summary><div class="body">Yes. Every tool runs with JavaScript inside your browser tab. You can verify it yourself: open DevTools, go to the Network tab, and process a file — no request carries your file anywhere. Turning off your internet after the page loads still lets the tools work.</div></details>
-      <details class="faq"><summary>Is PDFCraftFree really free? What is the catch?<span aria-hidden="true">+</span></summary><div class="body">All 26 tools are completely free — there is no Premium plan, no paid feature, no daily limit, no watermark and no signup. The site is planned to be supported by advertising placed away from the tools themselves, so the tools never sit behind a paywall.</div></details>
+      <details class="faq"><summary>Is PDFCraftFree really free? What is the catch?<span aria-hidden="true">+</span></summary><div class="body">All 27 tools are completely free — there is no Premium plan, no paid feature, no daily limit, no watermark and no signup. The site is planned to be supported by advertising placed away from the tools themselves, so the tools never sit behind a paywall.</div></details>
       <details class="faq"><summary>Is there really no file size or file count limit?<span aria-hidden="true">+</span></summary><div class="body">There is no artificial limit: we do not cap file size, the number of files per task, or how many conversions you run in a day. The only real limit is your own device — a very large PDF on a low-memory phone can be slow or run out of memory, because your phone or computer is doing the processing. On a typical laptop, files of several hundred MB are fine.</div></details>
       <details class="faq"><summary>Where do my files go? Is there a database?<span aria-hidden="true">+</span></summary><div class="body">Nowhere, and no. There is no database and no file storage of any kind. Your file is held temporarily in your browser tab’s memory while the tool works, and it is gone the moment you close the tab. The site is a static page (hostable free on Cloudflare Pages or Vercel) — the host only serves the page and never receives your files.</div></details>
       <details class="faq"><summary>How is this different from iLovePDF?<span aria-hidden="true">+</span></summary><div class="body">Same style of tools, opposite model. iLovePDF’s free plan caps files per task (for example 25 files for Merge, 1 file up to 15 MB for PDF to Word), keeps OCR and its advanced tools behind Premium ($9/month), and processes files on its servers, where they can be kept for up to 2 hours. PDFCraftFree removes the paywall and the caps, and processes everything in your browser instead. See the full comparison above.</div></details>
@@ -725,7 +725,7 @@ dialog.legal .close-row{display:flex;justify-content:flex-end;margin-top:14px}
   <div class="wrap cta-in">
     <h2>Your next document task is already free.</h2>
     <p>Pick a tool, drop your file, download the result. No Premium, no caps, no watermarks — and nothing is ever uploaded.</p>
-    <a class="btn btn-brand btn-lg" href="#tools" onclick="goHome(event,'tools')">Browse all 26 tools</a>
+    <a class="btn btn-brand btn-lg" href="#tools" onclick="goHome(event,'tools')">Browse all 27 tools</a>
     <p class="cta-reassure">No signup · No file size cap · Processed only on your device</p>
   </div>
 </section>
@@ -890,6 +890,26 @@ function addResult(blob, name, note){
   $('#results').appendChild(row);
 }
 function newZip(){ needLib('JSZip', 'ZIP'); return new JSZip(); }
+/* Unpack a ZIP in the browser and offer every file inside as a download.
+   Shared by the Extract ZIP tool and the Universal Converter. */
+async function extractZipContents(f){
+  needLib('JSZip', 'ZIP');
+  let zip;
+  try { zip = await new JSZip().loadAsync(await f.arrayBuffer()); }
+  catch(e){ throw new Error('“'+f.name+'” could not be opened as a ZIP file. If it is password-protected, extract it with your device’s file manager first — protected ZIPs are not supported.'); }
+  const entries = Object.keys(zip.files).map(n=>zip.files[n]).filter(en=>!en.dir && !/(^|\/)__MACOSX\//.test(en.name));
+  if (!entries.length) throw new Error('This ZIP contains no files — only empty folders.');
+  let done = 0;
+  for (const en of entries){
+    setProgress(Math.round(done/entries.length*100), 'Extracting file '+(done+1)+' of '+entries.length+'…');
+    const blob = await en.async('blob');
+    const parts = en.name.split('/').filter(Boolean);
+    const base = parts.length ? parts[parts.length-1] : en.name;
+    addResult(blob, base, parts.length>1 ? 'from folder '+parts.slice(0,-1).join('/') : undefined);
+    done++;
+  }
+  return entries.length;
+}
 async function fileToPdfDoc(file){
   if (!PDFLibRef) throw new Error('The PDF editor engine could not be loaded. Reload the page and try again — if it keeps failing, check your connection.');
   const buf = await file.arrayBuffer();
@@ -969,10 +989,12 @@ const ICONS = {
   meta:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>',
   word:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8.5 12.5 10 19l2-5 2 5 1.5-6.5"/></svg>',
   sheet:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>',
-  slides:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M12 16v3M8.5 21 12 19l3.5 2"/></svg>'
+  slides:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M12 16v3M8.5 21 12 19l3.5 2"/></svg>',
+  zip:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 8v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg>'
 };
 const TOOLS = [
- {slug:'universal-converter', name:'Universal Converter', cat:'convert', icon:'convert', hot:true, desc:'One converter for PDF, Word, Excel, PowerPoint, images & text — every conversion it lists really works. Free, no limits.', accept:'.pdf,.docx,.xlsx,.xls,.csv,.pptx,.odt,.ods,.odp,.rtf,.txt,.md,.heic,.heif,image/*', multi:false, about:'One converter for the formats people actually swap every day: add a file and it offers every format that file can genuinely become in a browser. PDFs convert to Word, Excel, PowerPoint, images or text; images convert to PDF, JPG, PNG, WebP or text (OCR); Word documents convert to PDF or text; spreadsheets convert to PDF, Excel, CSV or text; PowerPoint presentations convert to PDF or text (slide text); text files convert to PDF or Word. Formats a browser cannot honestly produce (for example turning a presentation back into an editable deck from a PDF) are simply not listed — no fake conversions. Like every tool here it is completely free with no file-count or size caps, and the conversion happens in your browser — the file is held only in temporary memory and is never uploaded or stored.'},
+ {slug:'universal-converter', name:'Universal Converter', cat:'convert', icon:'convert', hot:true, desc:'One converter for PDF, Word, Excel, PowerPoint, images & text — every conversion it lists really works. Free, no limits.', accept:'.pdf,.docx,.xlsx,.xls,.csv,.pptx,.odt,.ods,.odp,.rtf,.txt,.md,.heic,.heif,.zip,image/*', multi:false, about:'One converter for the formats people actually swap every day: add a file and it offers every format that file can genuinely become in a browser. PDFs convert to Word, Excel, PowerPoint, images or text; images convert to PDF, JPG, PNG, WebP or text (OCR); Word documents convert to PDF or text; spreadsheets convert to PDF, Excel, CSV or text; PowerPoint presentations convert to PDF or text (slide text); text files convert to PDF or Word; ZIP archives are unpacked so you can download every file inside. Formats a browser cannot honestly produce (for example turning a presentation back into an editable deck from a PDF) are simply not listed — no fake conversions. Like every tool here it is completely free with no file-count or size caps, and the conversion happens in your browser — the file is held only in temporary memory and is never uploaded or stored.'},
+ {slug:'extract-zip', name:'Extract ZIP', cat:'convert', icon:'zip', hot:true, desc:'Open a ZIP file and download everything inside it — no software to install.', accept:'.zip', multi:false, about:'Documents, photos and whole folders often arrive packed in a single ZIP file, and many phones have no built-in way to open one. Add your ZIP here and every file inside it is unpacked in your browser, listed with its size, ready to download one by one — folders inside the ZIP are shown in each file’s note so you know where it came from. The ZIP is opened locally on your device: nothing is uploaded or stored anywhere. Password-protected ZIPs cannot be opened in a browser — extract those with your device’s own file manager first.'},
  {slug:'merge-pdf', name:'Merge PDF', cat:'pdf', icon:'merge', desc:'Combine multiple PDFs into one file, in the order you choose.', accept:'.pdf', multi:true, about:'Merging is the most common PDF task in job applications and admissions: degrees, transcripts, CNIC copies and experience letters often have to be submitted as a single PDF. Add your files, drag or use the arrows to set the order, and merge — the combined file keeps the original page quality because pages are copied, not re-rendered.'},
  {slug:'split-pdf', name:'Split PDF', cat:'pdf', icon:'split', desc:'Extract page ranges or split a PDF into separate files (ZIP).', accept:'.pdf', multi:false, about:'Split a long PDF into the parts you actually need: extract pages 1–3 for an application, pull one chapter out of an ebook, or split every page into its own file. Ranges like “1-3, 5, 8-10” are supported, and multiple outputs are packed into one ZIP.'},
  {slug:'compress-pdf', name:'Compress PDF', cat:'pdf', icon:'compress', desc:'Shrink a PDF for portal upload limits — with a quality vs size slider.', accept:'.pdf', multi:false, about:'Government and job portals often reject PDFs above 200 KB or 2 MB. This tool re-renders pages as optimised JPEG images inside a new PDF. Stronger compression means a much smaller file, but text becomes part of the image (no longer selectable). Choose “Balanced” for everyday use and “Strong” only when a strict size limit forces it.'},
@@ -1083,7 +1105,7 @@ function openTool(slug){
   window.scrollTo({top:0});
 }
 function runLabel(t){
-  return { 'universal-converter':'Convert file','merge-pdf':'Merge PDFs','split-pdf':'Split PDF','compress-pdf':'Compress PDF','rotate-pdf':'Rotate & save','delete-pages':'Delete marked pages','organize-pdf':'Save new order','page-numbers':'Add page numbers','watermark-pdf':'Add watermark','jpg-to-pdf':'Create PDF','pdf-to-jpg':'Convert to images','pdf-to-text':'Extract text','ocr-image':'Run OCR','ocr-pdf':'Run OCR on PDF','pdf-to-word':'Convert to Word','pdf-to-excel':'Convert to Excel','pdf-to-pptx':'Convert to PowerPoint','word-to-pdf':'Convert to PDF','excel-to-pdf':'Convert to PDF','compress-image':'Compress image','resize-image':'Resize image','convert-image':'Convert image','heic-to-jpg':'Convert to JPG','photo-size':'Reduce to target size','text-to-pdf':'Create PDF','edit-metadata':'Save metadata' }[t.slug] || 'Process';
+  return { 'universal-converter':'Convert file','extract-zip':'Extract files','merge-pdf':'Merge PDFs','split-pdf':'Split PDF','compress-pdf':'Compress PDF','rotate-pdf':'Rotate & save','delete-pages':'Delete marked pages','organize-pdf':'Save new order','page-numbers':'Add page numbers','watermark-pdf':'Add watermark','jpg-to-pdf':'Create PDF','pdf-to-jpg':'Convert to images','pdf-to-text':'Extract text','ocr-image':'Run OCR','ocr-pdf':'Run OCR on PDF','pdf-to-word':'Convert to Word','pdf-to-excel':'Convert to Excel','pdf-to-pptx':'Convert to PowerPoint','word-to-pdf':'Convert to PDF','excel-to-pdf':'Convert to PDF','compress-image':'Compress image','resize-image':'Resize image','convert-image':'Convert image','heic-to-jpg':'Convert to JPG','photo-size':'Reduce to target size','text-to-pdf':'Create PDF','edit-metadata':'Save metadata' }[t.slug] || 'Process';
 }
 
 function buildInput(t){
@@ -1569,6 +1591,7 @@ function uniTargetsFor(f){
   if (ext==='pptx') return [['pdf','PDF'],['txt','Text (.txt)']];
   if (['xlsx','xls','csv'].indexOf(ext)>=0) return [['pdf','PDF'],['xlsx','Excel (.xlsx)'],['csv','CSV (.csv)'],['txt','Text (.txt)']];
   if (['txt','md'].indexOf(ext)>=0) return [['pdf','PDF'],['docx','Word (.docx)']];
+  if (ext==='zip') return [['extract','Extract all files from ZIP']];
   return [];
 }
 function populateUniFormats(){
@@ -1580,7 +1603,7 @@ function populateUniFormats(){
     sel.innerHTML = '<option value="">Unsupported file type</option>';
     if (!server && serverTargetsFor(f).length) showErr('“'+f.name+'” converts with the server engine (LibreOffice), which is not live yet — it will work right here as soon as the backend is deployed.');
     else if (server) showErr('The server engine cannot convert “'+f.name+'”. Switch the engine back to “In your browser”, or pick a document (Word, Excel, PowerPoint, ODF, RTF, CSV), a PDF, or a PNG/JPG/WebP image.');
-    else showErr('“'+f.name+'” — this file type is not supported yet. Supported: PDF, Word (.docx), Excel/CSV, PowerPoint (.pptx), images, HEIC and plain text files.');
+    else showErr('“'+f.name+'” — this file type is not supported yet. Supported: PDF, Word (.docx), Excel/CSV, PowerPoint (.pptx), images, HEIC, ZIP archives and plain text files.');
     return;
   }
   targets.forEach(pair=>{ const op = document.createElement('option'); op.value = pair[0]; op.textContent = pair[1]; sel.appendChild(op); });
@@ -1588,6 +1611,9 @@ function populateUniFormats(){
 }
 async function convertUniversal(f, target){
   const ext = fileExt(f); const base = f.name.replace(/\.[^.]+$/,'');
+  if (ext === 'zip'){
+    if (target === 'extract'){ const n = await extractZipContents(f); showOk('Extracted '+n+' file'+(n===1?'':'s')+' from “'+f.name+'” — download each one below.'); return; }
+  }
   if (ext === 'pdf'){
     if (target === 'txt'){ const pages = await pdfPageRows(f); showTextOutput(pagesToPlainText(pages), base+'.txt'); showOk('Text extracted from your PDF.'); return; }
     if (target === 'docx'){ const pages = await pdfPageRows(f); if (!pagesToPlainText(pages)) throw new Error('No text layer found — this looks like a scanned PDF. Use the OCR PDF tool first.'); const r = await buildDocxBlob(pages); addResult(r.blob, base+'.'+r.ext); showOk('Converted to Word — text-focused layout, so check tables and images after opening.'); return; }
@@ -2037,6 +2063,12 @@ async function runTool(t){
         await convertUniversal(f, target);
       }
       break;
+    }
+
+    case 'extract-zip': {
+      const f = needFile();
+      const n = await extractZipContents(f);
+      showOk('Done — '+n+' file'+(n===1?'':'s')+' extracted from “'+f.name+'”. Download each one below.'); break;
     }
 
     default: throw new Error('This tool is not available yet.');
