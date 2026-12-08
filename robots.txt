@@ -1,0 +1,8 @@
+# PDFCraftFree — robots.txt
+# All crawlers (including search and AI search crawlers) are welcome.
+# Nothing on this site is behind a login or paywall.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://pdfcraftfree.online/sitemap.xml

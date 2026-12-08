@@ -1,0 +1,47 @@
+# PDFCraftFree
+
+> Free PDF, image and OCR tools that run in your browser. No upload, no signup, no watermark.
+
+## Tools
+
+- [Merge PDF](https://pdfcraftfree.online/#/tool/merge-pdf): Combine several PDF files into one PDF, in the order you choose.
+- [Compress PDF](https://pdfcraftfree.online/#/tool/compress-pdf): Make a PDF file smaller so it is easier to share or upload.
+- [Split PDF](https://pdfcraftfree.online/#/tool/split-pdf): Extract page ranges or split a PDF into separate files.
+- [Rotate PDF](https://pdfcraftfree.online/#/tool/rotate-pdf): Rotate pages in a PDF to fix sideways or upside-down pages.
+- [PDF to Word](https://pdfcraftfree.online/#/tool/pdf-to-word): Convert a PDF into an editable Word document.
+- [PDF to Text](https://pdfcraftfree.online/#/tool/pdf-to-text): Extract the text layer of a PDF into plain editable text.
+- [PDF to JPG](https://pdfcraftfree.online/#/tool/pdf-to-jpg): Turn PDF pages into JPG images.
+- [PDF to Excel](https://pdfcraftfree.online/#/tool/pdf-to-excel): Convert tables in a PDF into an Excel spreadsheet.
+- [PDF to PowerPoint](https://pdfcraftfree.online/#/tool/pdf-to-pptx): Convert a PDF into an editable PowerPoint presentation.
+- [Word to PDF](https://pdfcraftfree.online/#/tool/word-to-pdf): Convert a Word document into a PDF file.
+- [Excel to PDF](https://pdfcraftfree.online/#/tool/excel-to-pdf): Convert an Excel spreadsheet into a PDF file.
+- [JPG to PDF](https://pdfcraftfree.online/#/tool/jpg-to-pdf): Combine JPG images into a single PDF file.
+- [Text to PDF](https://pdfcraftfree.online/#/tool/text-to-pdf): Turn plain text into a PDF document.
+- [OCR Image to Text](https://pdfcraftfree.online/#/tool/ocr-image): Extract text from a photo or scan, in 100+ languages.
+- [OCR PDF](https://pdfcraftfree.online/#/tool/ocr-pdf): Extract text from a scanned image-only PDF using OCR.
+- [Compress Image](https://pdfcraftfree.online/#/tool/compress-image): Make JPG, PNG or WebP images smaller with less quality loss.
+- [Convert Image](https://pdfcraftfree.online/#/tool/convert-image): Convert images between JPG, PNG and WebP formats.
+- [Resize Image](https://pdfcraftfree.online/#/tool/resize-image): Change an image's width and height in pixels.
+- [HEIC to JPG](https://pdfcraftfree.online/#/tool/heic-to-jpg): Convert iPhone HEIC photos into JPG files.
+- [Universal Converter](https://pdfcraftfree.online/#/tool/universal-converter): Convert a file between the formats this site supports.
+
+## Guides
+
+- [How it works](https://pdfcraftfree.online/#/how): How PDFCraftFree processes files in your browser without uploading them.
+- [Guides](https://pdfcraftfree.online/#/guides): Step-by-step guides for common PDF, image and OCR tasks.
+- [PDFCraftFree vs iLovePDF](https://pdfcraftfree.online/#/compare): A factual comparison of PDFCraftFree with iLovePDF's free limits.
+- [FAQ](https://pdfcraftfree.online/#/faq): Answers to common questions about the tools, privacy and limits.
+
+## Key Facts
+
+- Free tools: no payment, no signup, no watermark.
+- 27 tools for PDF, image and OCR tasks.
+- Files are processed in the browser on the user's own device; nothing is uploaded to a server.
+- OCR supports 100+ languages; English, Urdu, Arabic and Hindi work offline.
+- Launched December 2026.
+- Contact email: contact@pdfcraftfree.online
+
+## Contact
+
+- Website: https://pdfcraftfree.online
+- Email: contact@pdfcraftfree.online
