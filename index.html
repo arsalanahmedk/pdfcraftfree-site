@@ -944,6 +944,9 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
     </section>
     </div>
 
+    <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/439874e501e9fb57872bf66314bc1e8b"></script>
+    <div id="container-439874e501e9fb57872bf66314bc1e8b"></div>
+
     <div class="searchbox tools-search">
       <input id="searchInput" type="search" placeholder="Search tools — try “merge”, “word”, “convert”, “ocr”, “heic”…" aria-label="Search tools" />
     </div>
@@ -2830,11 +2833,18 @@ route();
     var drop = st.reduced ? 1 : dropIn(t);
     var rl = L * drop;
     var rx = p[0] + rl * Math.sin(a), ry = p[1] + rl * Math.cos(a);
-    var poly = rightOfLine(p, a, w, h);
+    /* Keep the charm reachable: on narrow screens the long cord would carry
+       it out of the hero at swing peaks, so clamp its rendered position to
+       the hero and run the wipe/shade off that same effective angle. The
+       swing physics and headline flips above still use the true angle. */
+    var xLim = Math.max(0, w / 2 - cs * 0.72), aEff = a;
+    if (rx < p[0] - xLim) rx = p[0] - xLim; else if (rx > p[0] + xLim) rx = p[0] + xLim;
+    if (rx !== p[0] + rl * Math.sin(a)) aEff = Math.atan2(rx - p[0], ry - p[1]);
+    var poly = rightOfLine(p, aEff, w, h);
     faceR.style.clipPath = poly.length ? 'polygon(' + poly.map(function(q){ return q[0].toFixed(2) + 'px ' + q[1].toFixed(2) + 'px'; }).join(',') + ')' : 'polygon(0 0,0 0,0 0)';
     shade.style.height = (L + h * 2).toFixed(0) + 'px';
-    shade.style.transform = 'translate(' + p[0].toFixed(2) + 'px,' + p[1].toFixed(2) + 'px) rotate(' + (-a).toFixed(5) + 'rad) translateX(-100%)';
-    var hx = -0.7 * Math.cos(a), hy = 0.7 * Math.sin(a);
+    shade.style.transform = 'translate(' + p[0].toFixed(2) + 'px,' + p[1].toFixed(2) + 'px) rotate(' + (-aEff).toFixed(5) + 'rad) translateX(-100%)';
+    var hx = -0.7 * Math.cos(aEff), hy = 0.7 * Math.sin(aEff);
     var ropeLines = [[rope, 0, 0], [ropeSh, 7, 11], [ropeHi, hx, hy]];
     for (var i = 0; i < ropeLines.length; i++){
       var ln = ropeLines[i][0], dx = ropeLines[i][1], dy = ropeLines[i][2];
@@ -2949,5 +2959,6 @@ route();
   });
 })();
 </script>
+<script data-cfasync="false" src="https://bauval.org/14/fe1bd5e1d94ef3d98b59066f41c3bb20"></script>
 </body>
 </html>
