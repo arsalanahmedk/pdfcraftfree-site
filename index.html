@@ -131,7 +131,7 @@
   ]
 }
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%239C2F23'/%3E%3Ccircle cx='32' cy='32' r='23.5' fill='none' stroke='%23FDF6E3' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='20.5' fill='none' stroke='%23D9B45C' stroke-width='1.2' stroke-dasharray='3 3.4'/%3E%3Ctext x='32' y='38.5' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='14.5' letter-spacing='1' fill='%23FDF6E3'%3EPCF%3C/text%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%231D4ED8'/%3E%3Ccircle cx='32' cy='32' r='23.5' fill='none' stroke='%23FDF6E3' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='20.5' fill='none' stroke='%23D9B45C' stroke-width='1.2' stroke-dasharray='3 3.4'/%3E%3Ctext x='32' y='38.5' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='14.5' letter-spacing='1' fill='%23FDF6E3'%3EPCF%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -158,8 +158,8 @@
      Dark = the same glows dimmed over deep navy, white-tinted glass,
      near-white ink. Working accent stays the deep blue family
      (#2563EB → #1E40AF gradients, #1D4ED8 / #93C5FD for text); the
-     PDF-stamp red lives on in the PCF seal only, green is success, red
-     is errors. Glass fills are translucent but text colours are chosen
+     the PCF seal is stamped in the same blue,
+     green is success, red is errors. Glass fills are translucent but text colours are chosen
      against the brightest glow behind them, so no text ever sits
      pale-on-pale in either theme; the header toggle stores the choice
      in localStorage and defaults to the system preference.
@@ -185,7 +185,7 @@
   --sheet-grad:linear-gradient(135deg, rgba(255,255,255,.60), rgba(255,255,255,.42));
   --field-grad:rgba(255,255,255,.62);
   --disc-grad:radial-gradient(circle at 35% 30%, rgba(255,255,255,.92), rgba(191,219,254,.55));
-  --brand-grad:linear-gradient(180deg,#c24a3d,#9c2f23);
+  --brand-grad:linear-gradient(180deg,#2563eb,#1e40af);
   --blue:#2563eb; --blue-deep:#1e40af;
   --blue-grad:linear-gradient(180deg,#2563eb,#1e40af);
   --blue-grad-hover:linear-gradient(180deg,#2f6df0,#1d4ed8);
@@ -196,7 +196,7 @@
   --glass-line:rgba(255,255,255,.65);
   --stitch:rgba(255,255,255,.55);
   --pill-bg:rgba(220,252,231,.6); --pill-ink:#166534;
-  --brand:#9c2f23; --brand-dark:#8a281c; --brand-press:#742116; --brand-soft:rgba(220,38,38,.10); --brand-ink:#8c2b1f;
+  --brand:#1d4ed8; --brand-dark:#1e40af; --brand-press:#1e3a8a; --brand-soft:rgba(37,99,235,.12); --brand-ink:#1d4ed8;
   --brass:#b08d3e;
   --accent:#15803d; --accent-dark:#166534; --accent-soft:rgba(34,197,94,.14); --accent-ink:#166534;
   --danger:#b91c1c; --danger-soft:rgba(239,68,68,.12);
@@ -228,7 +228,7 @@
     --sheet-grad:linear-gradient(135deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
     --field-grad:rgba(10,17,34,.50);
     --disc-grad:radial-gradient(circle at 35% 30%, rgba(255,255,255,.20), rgba(37,99,235,.22));
-    --brand-grad:linear-gradient(180deg,#d0604c,#a83c2c);
+    --brand-grad:linear-gradient(180deg,#3b82f6,#2563eb);
     --blue:#2563eb; --blue-deep:#1e40af;
     --blue-grad:linear-gradient(180deg,#2563eb,#1e40af);
     --blue-grad-hover:linear-gradient(180deg,#2f6df0,#1d4ed8);
@@ -239,7 +239,7 @@
     --glass-line:rgba(255,255,255,.18);
     --stitch:rgba(255,255,255,.16);
     --pill-bg:rgba(34,197,94,.16); --pill-ink:#86efac;
-    --brand:#cf5a48; --brand-dark:#e06a55; --brand-press:#a83c2c; --brand-soft:rgba(248,113,113,.14); --brand-ink:#f2a08e;
+    --brand:#3b82f6; --brand-dark:#60a5fa; --brand-press:#2563eb; --brand-soft:rgba(96,165,250,.16); --brand-ink:#93c5fd;
     --brass:#c9a856;
     --accent:#4ade80; --accent-dark:#4ade80; --accent-soft:rgba(74,222,128,.14); --accent-ink:#86efac;
     --danger:#fca5a5; --danger-soft:rgba(248,113,113,.14);
@@ -271,7 +271,7 @@
   --sheet-grad:linear-gradient(135deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
   --field-grad:rgba(10,17,34,.50);
   --disc-grad:radial-gradient(circle at 35% 30%, rgba(255,255,255,.20), rgba(37,99,235,.22));
-  --brand-grad:linear-gradient(180deg,#d0604c,#a83c2c);
+  --brand-grad:linear-gradient(180deg,#3b82f6,#2563eb);
   --blue:#2563eb; --blue-deep:#1e40af;
   --blue-grad:linear-gradient(180deg,#2563eb,#1e40af);
   --blue-grad-hover:linear-gradient(180deg,#2f6df0,#1d4ed8);
@@ -282,7 +282,7 @@
   --glass-line:rgba(255,255,255,.18);
   --stitch:rgba(255,255,255,.16);
   --pill-bg:rgba(34,197,94,.16); --pill-ink:#86efac;
-  --brand:#cf5a48; --brand-dark:#e06a55; --brand-press:#a83c2c; --brand-soft:rgba(248,113,113,.14); --brand-ink:#f2a08e;
+  --brand:#3b82f6; --brand-dark:#60a5fa; --brand-press:#2563eb; --brand-soft:rgba(96,165,250,.16); --brand-ink:#93c5fd;
   --brass:#c9a856;
   --accent:#4ade80; --accent-dark:#4ade80; --accent-soft:rgba(74,222,128,.14); --accent-ink:#86efac;
   --danger:#fca5a5; --danger-soft:rgba(248,113,113,.14);
@@ -313,7 +313,7 @@
   --sheet-grad:linear-gradient(135deg, rgba(255,255,255,.60), rgba(255,255,255,.42));
   --field-grad:rgba(255,255,255,.62);
   --disc-grad:radial-gradient(circle at 35% 30%, rgba(255,255,255,.92), rgba(191,219,254,.55));
-  --brand-grad:linear-gradient(180deg,#c24a3d,#9c2f23);
+  --brand-grad:linear-gradient(180deg,#2563eb,#1e40af);
   --blue:#2563eb; --blue-deep:#1e40af;
   --blue-grad:linear-gradient(180deg,#2563eb,#1e40af);
   --blue-grad-hover:linear-gradient(180deg,#2f6df0,#1d4ed8);
@@ -324,7 +324,7 @@
   --glass-line:rgba(255,255,255,.65);
   --stitch:rgba(255,255,255,.55);
   --pill-bg:rgba(220,252,231,.6); --pill-ink:#166534;
-  --brand:#9c2f23; --brand-dark:#8a281c; --brand-press:#742116; --brand-soft:rgba(220,38,38,.10); --brand-ink:#8c2b1f;
+  --brand:#1d4ed8; --brand-dark:#1e40af; --brand-press:#1e3a8a; --brand-soft:rgba(37,99,235,.12); --brand-ink:#1d4ed8;
   --brass:#b08d3e;
   --accent:#15803d; --accent-dark:#166534; --accent-soft:rgba(34,197,94,.14); --accent-ink:#166534;
   --danger:#b91c1c; --danger-soft:rgba(239,68,68,.12);
@@ -360,7 +360,7 @@ header.site{position:sticky;top:0;z-index:50;background:var(--leather-grad);-web
 .header-in{display:flex;align-items:center;gap:18px;padding:10px 0;flex-wrap:nowrap}
 .logo{display:flex;align-items:center;gap:10px;font-family:"Lora",Georgia,serif;font-weight:700;font-size:1.18rem;letter-spacing:-.01em;color:var(--header-ink)}
 .logo:hover{text-decoration:none}
-/* PCF stamp-seal monogram: a red rubber-stamp roundel with a cream ring,
+/* PCF stamp-seal monogram: a blue rubber-stamp roundel with a cream ring,
    a dashed brass inner ring and PCF set in Lora, tilted a few degrees like
    a stamp just pressed onto the page. The header mark presses in once on
    load (killed with everything else under prefers-reduced-motion). */
