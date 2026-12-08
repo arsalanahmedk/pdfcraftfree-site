@@ -380,6 +380,63 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--brand-ink)}
 #detailsBody ol,#detailsBody ul{padding-left:22px}
 .details-open{margin:20px 0 4px}
 
+/* ===== Pendulum Wipe Hero (restored, neumorphism theme) =====
+   A teal PDF-document charm hangs on a cord from a pivot far above the
+   frame; the cord is a hard wipe edge between two faces of the same hero:
+   deep teal (the question) and sage-mint (the answer). Physics and
+   interaction are a straight port of pendulum-wipe-hero.tsx: damped
+   double pendulum at fixed 240 Hz steps, drag/fling/tap/arrow keys,
+   autoplay energy pump, reduced-motion rest position, mobile menu sheet.
+   Faces use the site palette — sage-mint #E4EBE8 vs deep teal #0F766E —
+   and the site fonts, Sora for headlines, Public Sans for UI text. */
+.pwh-wrap{margin:20px 0 2px}
+.pwh-root{position:relative;width:100%;height:clamp(520px,80svh,740px);overflow:hidden;border-radius:24px;box-shadow:var(--neu);container-type:size;isolation:isolate;--pwh-g:clamp(16px,3.4cqw,48px);font-family:"Public Sans",ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:#0f766e;color:#e4ebe8}
+.pwh-face{position:absolute;inset:0;overflow:hidden}
+.pwh-face[data-face="L"]{pointer-events:none}
+.pwh-wash{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 80% at 50% -12%,rgba(255,255,255,.12),rgba(255,255,255,0) 62%),radial-gradient(90% 60% at 50% 115%,rgba(0,0,0,.13),rgba(0,0,0,0) 70%)}
+.pwh-bar{position:absolute;left:var(--pwh-g);right:var(--pwh-g);top:var(--pwh-g);height:44px;display:flex;align-items:center;justify-content:space-between}
+.pwh-logo{font-family:"Sora",sans-serif;font-size:16px;line-height:1;letter-spacing:.18em;font-weight:700;text-transform:uppercase;text-decoration:none;color:inherit;white-space:nowrap}
+.pwh-logo:hover{text-decoration:none}
+.pwh-links{position:absolute;left:50%;top:0;height:44px;transform:translateX(-50%);display:flex;align-items:center;gap:30px;margin:0;padding:0;list-style:none}
+.pwh-links a{color:inherit;text-decoration:none;font-size:14px;font-weight:600;line-height:1;white-space:nowrap;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding:3px 0;transition:background-size .3s}
+.pwh-links a:hover,.pwh-links a:focus-visible{background-size:100% 1px;text-decoration:none}
+.pwh-tools{display:flex;align-items:center;gap:6px}
+.pwh-tool{appearance:none;border:0;background:transparent;color:inherit;font:inherit;font-size:14px;font-weight:600;line-height:1;height:40px;padding:0 10px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap}
+.pwh-tool:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+.pwh-tool svg{width:18px;height:18px;flex:none}
+.pwh-count{min-width:20px;height:20px;padding:0 6px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;box-sizing:border-box}
+.pwh-menu{display:none}
+.pwh-head{position:absolute;left:var(--pwh-g);right:var(--pwh-g);top:42%;transform:translateY(-50%);margin:0;text-align:center;white-space:pre-line;font-family:"Sora","Public Sans",sans-serif;font-weight:700;line-height:.95;letter-spacing:-.015em;pointer-events:none;user-select:none;-webkit-user-select:none}
+.pwh-line{display:block}
+.pwh-foot{position:absolute;left:var(--pwh-g);right:var(--pwh-g);bottom:var(--pwh-g);display:flex;flex-direction:column;align-items:center;gap:18px}
+.pwh-tagline{margin:0;font-size:15px;line-height:1.45;text-align:center;opacity:.82;max-width:36em}
+.pwh-cta{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 26px;border-radius:999px;font-size:15px;font-weight:700;line-height:1;text-decoration:none;white-space:nowrap;transition:transform .25s cubic-bezier(.2,.9,.25,1)}
+.pwh-cta:hover{transform:translateY(-2px);text-decoration:none}
+.pwh-cta svg{width:16px;height:16px;transition:transform .25s}
+.pwh-cta:hover svg{transform:translateX(3px)}
+.pwh-shade{position:absolute;left:0;top:0;width:72px;transform-origin:0 0;pointer-events:none;background:linear-gradient(to left,rgba(0,0,0,.20),rgba(0,0,0,.05) 40%,rgba(0,0,0,0))}
+.pwh-rope{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none;overflow:visible}
+.pwh-charmbox{position:absolute;left:0;top:0;z-index:5;filter:drop-shadow(8px 12px 10px rgba(11,50,44,.35)) drop-shadow(2px 3px 3px rgba(11,50,44,.25))}
+.pwh-charm{position:relative;display:block;padding:0;margin:0;border:0;background:transparent;cursor:grab;touch-action:none;transform-origin:50% 4%;-webkit-tap-highlight-color:transparent;width:100%;height:100%}
+.pwh-charm:active{cursor:grabbing}
+.pwh-charm svg{position:absolute;left:0;top:0;display:block;width:100%;height:100%;pointer-events:none}
+.pwh-root a:focus-visible,.pwh-root button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.pwh-sheet{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;padding:var(--pwh-g);box-sizing:border-box;transform:translateY(-102%);transition:transform .5s cubic-bezier(.2,.9,.25,1),visibility 0s .5s;visibility:hidden}
+.pwh-sheet[hidden]{display:none}
+.pwh-sheet[data-open="true"]{transform:translateY(0);visibility:visible;transition:transform .5s cubic-bezier(.2,.9,.25,1)}
+.pwh-sheet-top{height:44px;display:flex;align-items:center;justify-content:space-between}
+.pwh-sheet ul{list-style:none;margin:auto 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.pwh-sheet ul a{color:inherit;text-decoration:none;font-family:"Sora",sans-serif;font-weight:800;font-size:clamp(32px,11cqw,60px);line-height:1.08;text-transform:uppercase}
+.pwh-sheet ul a:hover{text-decoration:none}
+.pwh-in{animation:pwh-rise .9s cubic-bezier(.2,.9,.25,1) both}
+@keyframes pwh-rise{from{opacity:0;transform:translateY(38%)}to{opacity:1;transform:none}}
+.pwh-fade{animation:pwh-fade .8s ease both}
+@keyframes pwh-fade{from{opacity:0}to{opacity:1}}
+.pwh-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
+@container (max-width:860px){.pwh-links,.pwh-tool-label{display:none}.pwh-menu{display:inline-flex}}
+@container (max-width:520px){.pwh-logo{font-size:14px;letter-spacing:.14em}.pwh-tool{padding:0 8px}.pwh-tagline{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.pwh-in,.pwh-fade{animation:none}.pwh-sheet,.pwh-sheet[data-open="true"],.pwh-cta,.pwh-cta svg,.pwh-links a{transition:none}}
+
 </style>
 </head>
 <body>
@@ -479,11 +536,116 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--brand-ink)}
 <!-- ============ HOME VIEW ============ -->
 <main id="homeView">
   <div class="wrap">
-    <section class="home-intro">
-      <h1>Free PDF, image &amp; OCR tools</h1>
-      <p class="home-sub">27 tools that run entirely in your browser — no Premium, no file caps, nothing uploaded. Pick a tool and start.</p>
-      <p class="home-note"><span class="privacy-pill"><span class="dot"></span> Files never leave your device</span></p>
+    <!-- ============ PENDULUM WIPE HERO ============ -->
+    <div class="pwh-wrap">
+    <section class="pwh-root" id="pwhRoot" aria-label="Pendulum hero — drag the document charm to flip the headline">
+      <div class="pwh-face" data-face="L" aria-hidden="true" style="background:#e4ebe8;color:#0b5f58;z-index:0">
+        <div class="pwh-wash"></div>
+        <header class="pwh-bar pwh-fade">
+          <a class="pwh-logo" href="#/" tabindex="-1">PDFCraftFree</a>
+          <nav aria-label="Hero">
+            <ul class="pwh-links">
+              <li><a href="#/" tabindex="-1">All tools</a></li>
+              <li><a href="#/compare" tabindex="-1">vs iLovePDF</a></li>
+              <li><a href="#/how" tabindex="-1">How it works</a></li>
+              <li><a href="#/faq" tabindex="-1">FAQ</a></li>
+            </ul>
+          </nav>
+          <div class="pwh-tools">
+            <button type="button" class="pwh-tool" tabindex="-1" data-pwh-search aria-label="Search tools">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <span class="pwh-tool-label">Search</span>
+            </button>
+            <button type="button" class="pwh-tool" tabindex="-1" data-pwh-tools aria-label="All 27 tools">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+              <span class="pwh-count" style="background:#0b5f58;color:#e4ebe8">27</span>
+            </button>
+            <button type="button" class="pwh-tool pwh-menu" tabindex="-1" data-pwh-menu aria-label="Menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+            </button>
+          </div>
+        </header>
+        <h1 class="pwh-head" id="pwhHeadL"></h1>
+        <div class="pwh-foot pwh-fade">
+          <p class="pwh-tagline">27 free PDF, image &amp; OCR tools — no Premium, no caps, no watermarks. Everything runs in your browser; your files never leave your device.</p>
+          <a class="pwh-cta" href="#tools" tabindex="-1" data-pwh-cta style="background:#0f766e;color:#fff">Browse the tools
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="pwh-shade" id="pwhShade" style="z-index:1"></div>
+      <div class="pwh-face" data-face="R" id="pwhFaceR" style="background:#0f766e;color:#e4ebe8;z-index:2">
+        <div class="pwh-wash"></div>
+        <header class="pwh-bar pwh-fade">
+          <a class="pwh-logo" href="#/">PDFCraftFree</a>
+          <nav aria-label="Hero">
+            <ul class="pwh-links">
+              <li><a href="#/">All tools</a></li>
+              <li><a href="#/compare">vs iLovePDF</a></li>
+              <li><a href="#/how">How it works</a></li>
+              <li><a href="#/faq">FAQ</a></li>
+            </ul>
+          </nav>
+          <div class="pwh-tools">
+            <button type="button" class="pwh-tool" data-pwh-search aria-label="Search tools">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <span class="pwh-tool-label">Search</span>
+            </button>
+            <button type="button" class="pwh-tool" data-pwh-tools aria-label="All 27 tools">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+              <span class="pwh-count" style="background:#e4ebe8;color:#0b5f58">27</span>
+            </button>
+            <button type="button" class="pwh-tool pwh-menu" id="pwhMenuBtn" aria-expanded="false" aria-label="Menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+            </button>
+          </div>
+        </header>
+        <h1 class="pwh-head" id="pwhHeadR"></h1>
+        <div class="pwh-foot pwh-fade">
+          <p class="pwh-tagline">27 free PDF, image &amp; OCR tools — no Premium, no caps, no watermarks. Everything runs in your browser; your files never leave your device.</p>
+          <a class="pwh-cta" href="#tools" data-pwh-cta style="background:#e4ebe8;color:#0b5f58">Browse the tools
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+      <svg class="pwh-rope" aria-hidden="true">
+        <line id="pwhRopeSh" stroke="rgba(0,0,0,.14)" stroke-width="3" stroke-linecap="round"/>
+        <line id="pwhRope" stroke="#5f7268" stroke-width="2" stroke-linecap="round"/>
+        <line id="pwhRopeHi" stroke="rgba(255,255,255,.35)" stroke-width="0.8" stroke-linecap="round"/>
+      </svg>
+      <div class="pwh-charmbox" id="pwhBox">
+        <button type="button" class="pwh-charm" id="pwhCharm" aria-label="Swing the document charm to flip the headline">
+          <svg viewBox="0 0 240 250" aria-hidden="true" focusable="false">
+            <circle cx="120" cy="24" r="14" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="13"/>
+            <circle cx="120" cy="24" r="14" fill="none" stroke="#0b5f58" stroke-width="8"/>
+            <rect x="117" y="36" width="6" height="16" fill="#0b5f58"/>
+            <rect x="28" y="50" width="184" height="184" rx="42" fill="#0f766e" stroke="rgba(228,235,232,.55)" stroke-width="2"/>
+            <path d="M92 92h34l24 24v76H92z" fill="#ffffff"/>
+            <path d="M126 92v24h24" fill="#cfe4de"/>
+            <path d="M103 142h36M103 162h36" stroke="#0f766e" stroke-width="7" stroke-linecap="round" fill="none"/>
+          </svg>
+        </button>
+      </div>
+      <div class="pwh-sheet" id="pwhSheet" data-open="false" role="dialog" aria-modal="true" aria-label="Menu" hidden style="background:#0b5f58;color:#e4ebe8">
+        <div class="pwh-sheet-top">
+          <span class="pwh-logo">PDFCraftFree</span>
+          <button type="button" class="pwh-tool" id="pwhSheetClose" aria-label="Close menu" tabindex="-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <ul>
+          <li><a href="#/" tabindex="-1" data-pwh-sheet-link>All tools</a></li>
+          <li><a href="#/compare" tabindex="-1" data-pwh-sheet-link>vs iLovePDF</a></li>
+          <li><a href="#/how" tabindex="-1" data-pwh-sheet-link>How it works</a></li>
+          <li><a href="#/faq" tabindex="-1" data-pwh-sheet-link>FAQ</a></li>
+        </ul>
+        <a class="pwh-cta" href="#tools" tabindex="-1" data-pwh-cta style="background:#e4ebe8;color:#0b5f58;align-self:flex-start">Browse the tools
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <p class="pwh-sr" id="pwhLive" aria-live="polite"></p>
     </section>
+    </div>
 
     <div class="searchbox tools-search">
       <input id="searchInput" type="search" placeholder="Search tools — try “merge”, “word”, “convert”, “ocr”, “heic”…" aria-label="Search tools" />
@@ -2140,6 +2302,332 @@ route();
   if (closeBtn) closeBtn.addEventListener('click', function(){ setMenu(false); });
   if (menu) menu.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setMenu(false); });
+})();
+</script>
+
+<script>
+/* ===== Pendulum Wipe Hero — vanilla port of pendulum-wipe-hero.tsx =====
+   Same physics and interaction as the React original: damped double
+   pendulum (cord + charm on its ring) integrated at fixed 240 Hz steps,
+   drag & fling, tap for a tug, mouse brush on the cord, arrow keys, an
+   autoplay energy pump that keeps the swing just wide enough to clear
+   the headline, copy that only swaps while its face is fully hidden, and
+   a reduced-motion rest position in the left gutter. Restyled to the
+   neumorphism theme: sage-mint face vs deep teal face, Sora headlines,
+   and the teal PDF-document icon as the charm instead of the hanger. */
+(function(){
+  var root = document.getElementById('pwhRoot');
+  if (!root) return;
+  var faceR = document.getElementById('pwhFaceR');
+  var shade = document.getElementById('pwhShade');
+  var rope = document.getElementById('pwhRope');
+  var ropeSh = document.getElementById('pwhRopeSh');
+  var ropeHi = document.getElementById('pwhRopeHi');
+  var box = document.getElementById('pwhBox');
+  var charm = document.getElementById('pwhCharm');
+  var headL = document.getElementById('pwhHeadL');
+  var headR = document.getElementById('pwhHeadR');
+  var liveEl = document.getElementById('pwhLive');
+  var sheet = document.getElementById('pwhSheet');
+  var menuBtn = document.getElementById('pwhMenuBtn');
+  var sheetClose = document.getElementById('pwhSheetClose');
+
+  var QUESTIONS = ["PDF TOO\nBIG?", "NEED IT\nIN WORD?", "SCAN YOU\nCAN'T READ?"];
+  var ANSWERS = ["COMPRESSED.", "CONVERTED.", "TEXT, IN\n100+ LANGUAGES."];
+  var CHARM_RATIO = 250 / 240;
+
+  /* ---- physics (verbatim from the source component) ---- */
+  var SWING = { g: 4.6, l1: 1, l2: 0.08, m1: 1.5, m2: 1, c1: 0.2, c2: 3, hand: 70, lagMax: 1.05, stop: 900, dt: 1 / 240 };
+  function swingAcc(s, torque){
+    var g = SWING.g, l1 = SWING.l1, l2 = SWING.l2, m1 = SWING.m1, m2 = SWING.m2, c1 = SWING.c1, c2 = SWING.c2;
+    var d = s.a1 - s.a2;
+    var den = 2 * m1 + m2 - m2 * Math.cos(2 * d);
+    var acc1 = (-g * (2 * m1 + m2) * Math.sin(s.a1) - m2 * g * Math.sin(s.a1 - 2 * s.a2) - 2 * Math.sin(d) * m2 * (s.w2 * s.w2 * l2 + s.w1 * s.w1 * l1 * Math.cos(d))) / (l1 * den);
+    var acc2 = (2 * Math.sin(d) * (s.w1 * s.w1 * l1 * (m1 + m2) + g * (m1 + m2) * Math.cos(s.a1) + s.w2 * s.w2 * l2 * m2 * Math.cos(d))) / (l2 * den);
+    return [acc1 - c1 * s.w1 + torque, acc2 - c2 * (s.w2 - s.w1)];
+  }
+  function charmAcc(s, acc1){
+    var g = SWING.g, l1 = SWING.l1, l2 = SWING.l2, c2 = SWING.c2;
+    var ax = l1 * (acc1 * Math.cos(s.a1) - s.w1 * s.w1 * Math.sin(s.a1));
+    var ay = l1 * (acc1 * Math.sin(s.a1) + s.w1 * s.w1 * Math.cos(s.a1));
+    return -((g + ay) * Math.sin(s.a2) + ax * Math.cos(s.a2)) / l2 - c2 * (s.w2 - s.w1);
+  }
+  function stepSwing(s, torque, dragTo){
+    var dt = SWING.dt, acc1, acc2;
+    if (dragTo === null){ var a = swingAcc(s, torque); acc1 = a[0]; acc2 = a[1]; }
+    else { acc1 = SWING.hand * (dragTo - s.a1) - 2 * Math.sqrt(SWING.hand) * s.w1; acc2 = charmAcc(s, acc1); }
+    var lag = s.a2 - s.a1;
+    var over = Math.abs(lag) - SWING.lagMax;
+    if (over > 0) acc2 -= Math.sign(lag) * (SWING.stop * over + 14 * Math.abs(s.w2 - s.w1));
+    s.w1 += acc1 * dt; s.w2 += acc2 * dt;
+    var lim = 1.25;
+    if (s.a1 > lim && s.w1 > 0) s.w1 *= 0.9;
+    if (s.a1 < -lim && s.w1 < 0) s.w1 *= 0.9;
+    s.a1 += s.w1 * dt; s.a2 += s.w2 * dt;
+  }
+  function amplitudeOf(s){
+    var w0sq = SWING.g / (SWING.l1 + SWING.l2);
+    var e = (s.w1 * s.w1) / (2 * w0sq) + (1 - Math.cos(s.a1));
+    return Math.acos(Math.max(-1, 1 - e));
+  }
+  function pumpTorque(s, target){
+    var err = target - amplitudeOf(s);
+    var k = Math.max(-0.7, Math.min(0.9, 9 * err));
+    return (k * s.w1) / (Math.abs(s.w1) + 0.25);
+  }
+  /* ---- wipe geometry (verbatim) ---- */
+  function angleFrom(p, x){ return Math.atan2(x[0] - p[0], x[1] - p[1]); }
+  function rightOfLine(p, a, w, h){
+    var c = Math.cos(a), s = Math.sin(a);
+    var f = function(q){ return (q[0] - p[0]) * c - (q[1] - p[1]) * s; };
+    var bx = [[0,0],[w,0],[w,h],[0,h]], out = [];
+    for (var i = 0; i < 4; i++){
+      var A = bx[i], B = bx[(i + 1) % 4], fa = f(A), fb = f(B);
+      if (fa >= 0) out.push(A);
+      if ((fa >= 0) !== (fb >= 0)){ var t = fa / (fa - fb); out.push([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t]); }
+    }
+    return out;
+  }
+  function spanOf(p, x0, y0, x1, y1){
+    var as = [angleFrom(p, [x0,y0]), angleFrom(p, [x1,y0]), angleFrom(p, [x1,y1]), angleFrom(p, [x0,y1])];
+    return [Math.min.apply(null, as), Math.max.apply(null, as)];
+  }
+  function hiddenSide(a, span){ if (a < span[0]) return "L"; if (a > span[1]) return "R"; return null; }
+  function dropIn(t){
+    var u = Math.max(0, t - 0.15);
+    if (u <= 0) return 0.55;
+    var k = 1 - Math.exp(-5.2 * u) * Math.cos(7.5 * u);
+    return 0.55 + 0.45 * Math.min(1.04, k);
+  }
+  function lines(s){ return s.split("\n"); }
+
+  /* ---- state ---- */
+  var st = {
+    s: { a1: -0.5, w1: 0, a2: -0.5, w2: 0 },
+    faces: { L: 0, R: 0 },
+    armed: { L: false, R: false },
+    w: 0, h: 0, fit: null,
+    drag: null, lastUser: -1e9, t0: 0, reduced: false, hover: null
+  };
+  function geo(w, h, reduced){
+    var base = Math.max(0.72 * h, Math.min(1.9 * h, 1.25 * w));
+    var g = Math.max(16, Math.min(48, w * 0.034));
+    var px = reduced ? g * 0.5 : w / 2;
+    var py = Math.min(0.66 * h - base, -(w / 2) / Math.tan(0.72));
+    var L = 0.66 * h - py;
+    var charmSize = Math.max(56, Math.min(104, h * 0.1, w * 0.17));
+    return { L: L, p: [px, py], charm: charmSize };
+  }
+
+  /* ---- headlines ---- */
+  function renderHeadlines(){
+    var qi = st.faces.R % QUESTIONS.length, ai = st.faces.L % ANSWERS.length;
+    function fill(el, text, size){
+      el.innerHTML = lines(text).map(function(l, i){
+        return '<span class="pwh-line pwh-in" style="animation-delay:' + (0.55 + i * 0.09).toFixed(2) + 's">' + l + '</span>';
+      }).join('');
+      el.style.fontSize = size ? size.toFixed(2) + 'px' : '11cqw';
+      el.style.visibility = st.fit ? 'visible' : 'hidden';
+    }
+    fill(headR, QUESTIONS[qi], st.fit ? st.fit.q[qi] : 0);
+    fill(headL, ANSWERS[ai], st.fit ? st.fit.a[ai] : 0);
+    liveEl.textContent = lines(QUESTIONS[qi]).join(' ') + ' ' + lines(ANSWERS[ai]).join(' ');
+  }
+  function applySizes(){
+    if (!st.fit) return;
+    headR.style.fontSize = st.fit.q[st.faces.R % QUESTIONS.length].toFixed(2) + 'px';
+    headL.style.fontSize = st.fit.a[st.faces.L % ANSWERS.length].toFixed(2) + 'px';
+    headR.style.visibility = 'visible'; headL.style.visibility = 'visible';
+    var cs = geo(st.w || 1440, st.h || 900, false).charm;
+    box.style.width = cs + 'px'; box.style.height = (cs * CHARM_RATIO) + 'px';
+  }
+
+  /* ---- measure: size each headline to its own text ---- */
+  function measure(){
+    var r = root.getBoundingClientRect();
+    var w = r.width, h = r.height;
+    if (!w || !h) return;
+    var g = Math.max(16, Math.min(48, w * 0.034));
+    var ctx = document.createElement('canvas').getContext('2d');
+    if (!ctx) return;
+    ctx.font = '700 100px Sora, "Arial Black", sans-serif';
+    var avail = w - 2 * g - 8;
+    function sizeOf(t){
+      var ls = lines(t), widest = 0, i;
+      for (i = 0; i < ls.length; i++) widest = Math.max(widest, ctx.measureText(ls[i]).width);
+      var s = Math.max(28, Math.min((avail / widest) * 100, w * 0.125, (h * 0.3) / (ls.length * 0.9)));
+      return { s: s, w: (widest * s) / 100, h: ls.length * 0.92 * s };
+    }
+    var q = QUESTIONS.map(sizeOf), a = ANSWERS.map(sizeOf), all = q.concat(a);
+    st.fit = {
+      q: q.map(function(x){ return x.s; }),
+      a: a.map(function(x){ return x.s; }),
+      w: Math.max.apply(null, all.map(function(x){ return x.w; })),
+      h: Math.max.apply(null, all.map(function(x){ return x.h; }))
+    };
+    st.w = w; st.h = h;
+    applySizes();
+  }
+  measure();
+  renderHeadlines();
+  if (document.fonts && document.fonts.load){
+    Promise.all([document.fonts.load('700 100px Sora'), document.fonts.load('600 16px "Public Sans"')]).then(measure).catch(function(){});
+  }
+  if (window.ResizeObserver) new ResizeObserver(measure).observe(root);
+
+  /* ---- the loop ---- */
+  var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+  st.reduced = mq.matches;
+  function onMq(){ st.reduced = mq.matches; }
+  if (mq.addEventListener) mq.addEventListener('change', onMq); else if (mq.addListener) mq.addListener(onMq);
+  if (st.reduced){ st.s.a1 = 0; st.s.a2 = 0; }
+  var visible = true;
+  if (window.IntersectionObserver){
+    new IntersectionObserver(function(es){ visible = es[0] ? es[0].isIntersecting : true; }).observe(root);
+  }
+  var last = performance.now(); st.t0 = last; var acc = 0;
+  function frame(now){
+    requestAnimationFrame(frame);
+    var dtw = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    var w = st.w, h = st.h, f = st.fit;
+    if (!w || !h || !f || !visible) return;
+    var gm = geo(w, h, st.reduced), L = gm.L, p = gm.p, cs = gm.charm;
+    var s = st.s, t = (now - st.t0) / 1000;
+    var cx = w / 2, cy = h * 0.42;
+    var zone = spanOf(p, cx - f.w / 2, cy - f.h / 2, cx + f.w / 2, cy + f.h / 2);
+    var copyAmp = Math.max(-zone[0], zone[1]) + 0.06;
+    var idle = now - st.lastUser > 3200 && !st.drag;
+    var torque = 0;
+    if (!st.reduced && !st.drag && idle && t > 1.6) torque = pumpTorque(s, Math.min(1.05, copyAmp + 0.03));
+    acc += dtw;
+    var steps = 0;
+    while (acc >= SWING.dt && steps < 40){ stepSwing(s, torque, st.drag ? st.drag.to : null); acc -= SWING.dt; steps++; }
+    if (steps >= 40) acc = 0;
+    var a = s.a1, hid = hiddenSide(a, zone), changed = false;
+    if (hid === 'L'){ if (st.armed.L){ st.faces.L = (st.faces.L + 1) % ANSWERS.length; st.armed.L = false; changed = true; } } else st.armed.L = true;
+    if (hid === 'R'){ if (st.armed.R){ st.faces.R = (st.faces.R + 1) % QUESTIONS.length; st.armed.R = false; changed = true; } } else st.armed.R = true;
+    if (changed) renderHeadlines();
+    var drop = st.reduced ? 1 : dropIn(t);
+    var rl = L * drop;
+    var rx = p[0] + rl * Math.sin(a), ry = p[1] + rl * Math.cos(a);
+    var poly = rightOfLine(p, a, w, h);
+    faceR.style.clipPath = poly.length ? 'polygon(' + poly.map(function(q){ return q[0].toFixed(2) + 'px ' + q[1].toFixed(2) + 'px'; }).join(',') + ')' : 'polygon(0 0,0 0,0 0)';
+    shade.style.height = (L + h * 2).toFixed(0) + 'px';
+    shade.style.transform = 'translate(' + p[0].toFixed(2) + 'px,' + p[1].toFixed(2) + 'px) rotate(' + (-a).toFixed(5) + 'rad) translateX(-100%)';
+    var hx = -0.7 * Math.cos(a), hy = 0.7 * Math.sin(a);
+    var ropeLines = [[rope, 0, 0], [ropeSh, 7, 11], [ropeHi, hx, hy]];
+    for (var i = 0; i < ropeLines.length; i++){
+      var ln = ropeLines[i][0], dx = ropeLines[i][1], dy = ropeLines[i][2];
+      ln.setAttribute('x1', (p[0] + dx).toFixed(2)); ln.setAttribute('y1', (p[1] + dy).toFixed(2));
+      ln.setAttribute('x2', (rx + dx).toFixed(2)); ln.setAttribute('y2', (ry + dy).toFixed(2));
+    }
+    box.style.transform = 'translate(' + (rx - cs / 2).toFixed(2) + 'px,' + (ry - cs * 0.012).toFixed(2) + 'px)';
+    charm.style.transform = 'rotate(' + (-s.a2).toFixed(5) + 'rad)';
+  }
+  requestAnimationFrame(frame);
+
+  /* ---- input: drag, fling, tap, brush, keys ---- */
+  function localPt(e){ var r = root.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+  function kick(dir, amount){ st.s.w1 += dir * amount; st.lastUser = performance.now(); }
+  function tugDir(){ return st.s.w1 !== 0 ? Math.sign(st.s.w1) : -Math.sign(st.s.a1 || 1); }
+  charm.addEventListener('pointerdown', function(e){
+    if (!st.w) return;
+    try { charm.setPointerCapture(e.pointerId); } catch (err) {}
+    var p = geo(st.w, st.h, st.reduced).p;
+    var q = localPt(e), a = angleFrom(p, q);
+    st.drag = { id: e.pointerId, to: a, hist: [[performance.now(), a]], moved: 0, x0: q[0], y0: q[1] };
+    st.lastUser = performance.now();
+  });
+  charm.addEventListener('pointermove', function(e){
+    var d = st.drag;
+    if (!d || d.id !== e.pointerId) return;
+    var p = geo(st.w, st.h, st.reduced).p;
+    var q = localPt(e);
+    var a = Math.max(-1.2, Math.min(1.2, angleFrom(p, q)));
+    d.to = a;
+    d.moved = Math.max(d.moved, Math.hypot(q[0] - d.x0, q[1] - d.y0));
+    var now = performance.now();
+    d.hist.push([now, a]);
+    while (d.hist.length > 2 && now - d.hist[0][0] > 90) d.hist.shift();
+    st.lastUser = now;
+  });
+  function charmUp(e){
+    var d = st.drag;
+    if (!d || d.id !== e.pointerId) return;
+    st.drag = null;
+    st.lastUser = performance.now();
+    if (d.moved < 6){ kick(tugDir(), 0.75); return; }
+    var h0 = d.hist[0], h1 = d.hist[d.hist.length - 1];
+    var dt = (h1[0] - h0[0]) / 1000;
+    if (dt > 0.008) st.s.w1 = Math.max(-3.2, Math.min(3.2, (h1[1] - h0[1]) / dt));
+  }
+  charm.addEventListener('pointerup', charmUp);
+  charm.addEventListener('pointercancel', charmUp);
+  root.addEventListener('pointermove', function(e){
+    if (st.drag || e.pointerType !== 'mouse' || !st.w) return;
+    var gm = geo(st.w, st.h, st.reduced), L = gm.L, p = gm.p;
+    var q = localPt(e), prev = st.hover, now = performance.now();
+    st.hover = [q[0], q[1], now];
+    if (!prev || now - prev[2] > 80) return;
+    var a = st.s.a1, c = Math.cos(a), sn = Math.sin(a);
+    var along = (q[0] - p[0]) * sn + (q[1] - p[1]) * c;
+    var across = (q[0] - p[0]) * c - (q[1] - p[1]) * sn;
+    if (along < 0 || along > L * 1.08 || Math.abs(across) > 26) return;
+    var mv = (q[0] - prev[0]) * c - (q[1] - prev[1]) * sn;
+    st.s.w1 += Math.max(-0.12, Math.min(0.12, (mv / L) * 1.6));
+    st.lastUser = now;
+  });
+  charm.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight'){ e.preventDefault(); kick(e.key === 'ArrowLeft' ? -1 : 1, 0.6); }
+    else if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); kick(tugDir(), 0.75); }
+  });
+
+  /* ---- hero bar actions: search & tools scroll to the grid below ---- */
+  function scrollToId(id, focusIt){
+    var el = document.getElementById(id);
+    if (!el) return;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: focusIt ? 'center' : 'start' });
+    if (focusIt) setTimeout(function(){ el.focus({ preventScroll: true }); }, reduce ? 0 : 450);
+  }
+  root.querySelectorAll('[data-pwh-search]').forEach(function(b){ b.addEventListener('click', function(){ scrollToId('searchInput', true); }); });
+  root.querySelectorAll('[data-pwh-tools]').forEach(function(b){ b.addEventListener('click', function(){ scrollToId('tools', false); }); });
+  root.querySelectorAll('[data-pwh-cta]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); closeMenu(); scrollToId('tools', false); }); });
+
+  /* ---- mobile menu sheet: Escape closes, focus moves in and back ---- */
+  var menuOpen = false, sheetHideTimer = null;
+  function setSheetTabs(){
+    sheet.querySelectorAll('a, button').forEach(function(el){ el.tabIndex = menuOpen ? 0 : -1; });
+  }
+  function openMenu(){
+    if (sheetHideTimer){ clearTimeout(sheetHideTimer); sheetHideTimer = null; }
+    menuOpen = true;
+    sheet.hidden = false;
+    void sheet.offsetWidth; /* reflow, so removing [hidden] doesn't skip the slide-in */
+    sheet.setAttribute('data-open', 'true');
+    if (menuBtn) menuBtn.setAttribute('aria-expanded', 'true');
+    setSheetTabs();
+    var first = sheet.querySelector('a');
+    if (first) first.focus();
+  }
+  function closeMenu(){
+    if (!menuOpen) return;
+    menuOpen = false;
+    sheet.setAttribute('data-open', 'false');
+    if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+    setSheetTabs();
+    /* Once the slide-out finishes the sheet leaves the layout entirely, so
+       its links are not phantom controls while the menu is closed. */
+    if (sheetHideTimer) clearTimeout(sheetHideTimer);
+    sheetHideTimer = setTimeout(function(){ if (!menuOpen) sheet.hidden = true; sheetHideTimer = null; }, st.reduced ? 0 : 520);
+  }
+  if (menuBtn) menuBtn.addEventListener('click', openMenu);
+  if (sheetClose) sheetClose.addEventListener('click', function(){ closeMenu(); if (menuBtn) menuBtn.focus(); });
+  sheet.querySelectorAll('[data-pwh-sheet-link]').forEach(function(a){ a.addEventListener('click', closeMenu); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && menuOpen){ closeMenu(); if (menuBtn) menuBtn.focus(); }
+  });
 })();
 </script>
 
