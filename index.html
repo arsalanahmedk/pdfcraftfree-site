@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>PDFCraftFree — Free PDF, Image & OCR Tools Online (No Upload)</title>
 <meta name="color-scheme" content="light dark" />
-<meta name="description" id="seoDesc" content="PDFCraftFree — 27 free PDF, image and OCR tools that run 100% in your browser. Merge, split, compress and convert PDF, Word, Excel and images. No signup, no upload, no watermark." />
+<meta name="description" id="seoDesc" content="27 free PDF, image & OCR tools that run 100% in your browser. Merge, split, compress and convert PDF, Word, Excel and images. No signup, no upload." />
 <meta name="keywords" content="ilovepdf alternative free, merge pdf, split pdf, compress pdf, pdf to word free, pdf to excel, pdf to powerpoint, word to pdf, universal file converter, free ocr, ocr all languages, urdu ocr, arabic ocr, hindi ocr, persian ocr, jpg to pdf, pdf to jpg, image compressor, cnic photo resize, heic to jpg" />
 <meta name="theme-color" content="#2563eb" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
@@ -39,6 +39,7 @@
       "@id": "https://pdfcraftfree.online/#organization",
       "name": "PDFCraftFree",
       "url": "https://pdfcraftfree.online/",
+      "description": "PDFCraftFree provides 27 free PDF, image and OCR tools that run entirely in the visitor's browser — no signup, no upload, no watermark and no file limits.",
       "logo": "https://pdfcraftfree.online/assets/og-image.png",
       "email": "contact@pdfcraftfree.online",
       "contactPoint": { "@type": "ContactPoint", "email": "contact@pdfcraftfree.online", "contactType": "customer support" }
@@ -64,7 +65,8 @@
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "description": "PDFCraftFree is a free online toolkit of 27 PDF, image and OCR tools. Every tool runs entirely in the visitor's browser — files are never uploaded, stored or kept in a database. There is no Premium plan, no signup, no watermark and no file-size, file-count or daily limit; the only limit is the device's own memory.",
-      "featureList": "Merge PDF, Split PDF, Compress PDF, Rotate PDF, Delete Pages, Organize Pages, Add Page Numbers, Add Watermark, Edit PDF Metadata, Universal Converter, Extract ZIP, PDF to Word, PDF to Excel, PDF to PowerPoint, Word to PDF, Excel to PDF, JPG to PDF, PDF to JPG, PDF to Text, Text to PDF, HEIC to JPG, OCR Image to Text in 100+ languages, OCR PDF to Text, Compress Image, Resize Image, Convert Image, Photo and Signature Size Reducer"
+      "featureList": "Merge PDF, Split PDF, Compress PDF, Rotate PDF, Delete Pages, Organize Pages, Add Page Numbers, Add Watermark, Edit PDF Metadata, Universal Converter, Extract ZIP, PDF to Word, PDF to Excel, PDF to PowerPoint, Word to PDF, Excel to PDF, JPG to PDF, PDF to JPG, PDF to Text, Text to PDF, HEIC to JPG, OCR Image to Text in 100+ languages, OCR PDF to Text, Compress Image, Resize Image, Convert Image, Photo and Signature Size Reducer",
+      "screenshot": "https://pdfcraftfree.online/assets/og-image.png"
     },
     {
       "@type": "BreadcrumbList",
@@ -80,6 +82,7 @@
     {
       "@type": "FAQPage",
       "@id": "https://pdfcraftfree.online/#/faq",
+      "description": "Answers about PDFCraftFree: whether the tools are really free, whether files are uploaded or stored, file-size limits, Urdu OCR accuracy, and how it differs from iLovePDF.",
       "mainEntity": [
         {
           "@type": "Question",
@@ -127,6 +130,22 @@
           "acceptedAnswer": { "@type": "Answer", "text": "Yes — and the no-upload design is exactly why many people prefer it for contracts, ID documents and financial statements. Nothing about your file (name, contents or metadata) is sent to us or any third party." }
         }
       ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pdfcraftfree.online/#webpage",
+      "url": "https://pdfcraftfree.online/",
+      "name": "PDFCraftFree — Free PDF, Image & OCR Tools Online (No Upload)",
+      "description": "27 free PDF, image & OCR tools that run 100% in your browser. Merge, split, compress and convert PDF, Word, Excel and images. No signup, no upload.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://pdfcraftfree.online/#website" },
+      "about": { "@id": "https://pdfcraftfree.online/#app" },
+      "author": { "@id": "https://pdfcraftfree.online/#organization" },
+      "dateModified": "2026-12-12",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".pwh-tagline", "#free-tools"]
+      }
     }
   ]
 }
@@ -418,7 +437,7 @@ nav.main a:hover{background:var(--blue-soft);text-decoration:none}
 .mm-top{display:block;font-family:"Lora",Georgia,serif;font-weight:700;font-size:1.2rem;color:var(--ink);padding:13px 2px;border-bottom:1px solid var(--line)}
 .mm-top:hover{color:var(--blue-ink);text-decoration:none}
 .mm-group{margin-top:22px}
-.mm-group h5{font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.mm-group .mm-group-title{font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
 .mm-group a{display:block;padding:10px 2px;font-weight:600;font-size:1.02rem;color:var(--ink);border-bottom:1px solid var(--line)}
 .mm-group a:hover{color:var(--blue-ink);text-decoration:none}
 .mm-note{margin-top:26px;display:flex;gap:8px;align-items:center;color:var(--muted);font-size:.9rem;font-weight:600}
@@ -449,6 +468,22 @@ body.menu-open{overflow:hidden}
 .searchbox input::placeholder{color:var(--muted);opacity:1}
 .searchbox input:focus{outline:2px solid var(--blue);outline-offset:2px}
 
+/* skip link — hidden until keyboard focus */
+.skip-link{position:absolute;left:16px;top:-64px;z-index:300;background:var(--blue-grad);color:#fff;font-weight:700;padding:12px 20px;border-radius:0 0 12px 12px;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:0;color:#fff}
+
+/* home tools heading (the page's single H1) */
+.tools-heading{font-size:clamp(1.55rem,3.6vw,2.15rem);font-weight:700;letter-spacing:-.01em;color:var(--on-desk);margin:30px 0 0;scroll-margin-top:84px}
+#tools{scroll-margin-top:84px}
+#tools:focus{outline:none}
+
+/* breadcrumb (tool workspace) */
+.crumb-list{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:0}
+.crumb-list li{display:flex;align-items:center;gap:8px}
+.crumb-list li+li::before{content:"/";color:var(--muted)}
+.crumb-list a{font-weight:700;color:var(--blue-ink);display:inline-flex;align-items:center;min-height:44px;padding:6px 2px}
+.crumb-list [aria-current]{color:var(--ink);font-weight:600}
+
 /* categories + tool grid */
 .cats{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 18px}
 .cat-btn{border:1px solid var(--glass-line);background:var(--paper-btn-grad);-webkit-backdrop-filter:var(--glass-sm);backdrop-filter:var(--glass-sm);border-radius:999px;padding:9px 17px;font-weight:600;cursor:pointer;min-height:44px;color:var(--muted);box-shadow:var(--btn-sh)}
@@ -462,7 +497,7 @@ body.menu-open{overflow:hidden}
 .tool-ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--disc-grad);border:1px solid var(--glass-line);box-shadow:inset 0 1px 0 var(--glass-line), 0 4px 10px rgba(30,58,138,.12);color:var(--blue-ink)}
 .tool-ic svg{width:22px;height:22px}
 .tool-card[data-cat="ocr"] .tool-ic{color:var(--accent-ink)}
-.tool-card h3{font-size:1.02rem;letter-spacing:-.01em;font-weight:600;margin:0}
+.tool-card h2{font-size:1.02rem;letter-spacing:-.01em;font-weight:600;margin:0}
 .tool-card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.5;flex:1}
 .tool-tag{align-self:flex-start;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .tool-tag.hot{color:var(--accent-ink);background:var(--accent-soft);padding:3px 8px;border-radius:999px}
@@ -531,14 +566,14 @@ table.cmp tbody tr:last-child td{border-bottom:none}
 
 /* legal pages */
 .legal-page{max-width:800px;padding-bottom:36px}
-.legal-page h1{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700;letter-spacing:-.01em;margin-bottom:12px}
+.legal-page h1,.legal-page h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700;letter-spacing:-.01em;margin-bottom:12px}
 .legal-page p,.legal-page li{color:var(--muted)}
 .legal-page ul{padding-left:22px}
 
 /* tool workspace */
 .crumb{font-size:.9rem;color:var(--muted);padding:18px 0 0}
 .tool-head{padding:12px 0 6px;max-width:760px}
-.tool-head h1{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:700;letter-spacing:-.01em}
+.tool-head h1,.tool-head h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:700;letter-spacing:-.01em}
 .tool-head p{color:var(--muted);margin:10px 0 0;font-size:1.05rem}
 .workspace{background:var(--sheet-grad);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);border:1px solid var(--glass-line);border-radius:20px;padding:22px;margin-top:20px;box-shadow:var(--shadow-paper)}
 .dropzone{border:2px dashed var(--line-strong);border-radius:16px;padding:34px 18px;text-align:center;cursor:pointer;background:var(--paper2);-webkit-backdrop-filter:var(--glass-sm);backdrop-filter:var(--glass-sm);box-shadow:var(--well);transition:border-color .15s}
@@ -605,8 +640,8 @@ textarea.output{width:100%;min-height:190px;border:1px solid var(--line-strong);
 /* footer — a frosted glass bar with the wordmark floating in it */
 footer.site{margin-top:44px;background:var(--leather-grad);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);color:var(--header-ink);box-shadow:0 -10px 30px rgba(15,35,90,.12), inset 0 1px 0 var(--glass-line);border-top:1px solid var(--glass-line)}
 .footer-wordmark{font-family:"Lora",Georgia,serif;font-weight:700;font-size:clamp(1.8rem,6vw,3.8rem);line-height:1.1;letter-spacing:.16em;color:var(--wordmark);text-align:center;padding:30px 0 2px;user-select:none;white-space:nowrap;text-shadow:0 1px 0 var(--glass-line);display:flex;flex-direction:column;align-items:center;gap:16px}
-.footer-in{padding:24px 0;display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr 1fr;gap:30px}
-footer.site h4{margin:0 0 12px;font-size:.98rem;font-family:"Lora",Georgia,serif;color:var(--header-ink)}
+.footer-in{padding:24px 0;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1fr 1fr;gap:30px}
+footer.site h3{margin:0 0 12px;font-size:.98rem;font-family:"Lora",Georgia,serif;color:var(--header-ink)}
 footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 footer.site a,footer.site button.linklike{color:var(--on-desk-muted);font-size:.93rem;padding:7px 0;display:inline-block;min-height:36px}
 footer.site button.linklike{background:none;border:none;cursor:pointer;font:inherit;text-align:left;box-shadow:none}
@@ -632,7 +667,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
   .tool-card{padding:14px;border-radius:9px;gap:7px}
   .tool-ic{width:38px;height:38px}
   .tool-ic svg{width:20px;height:20px}
-  .tool-card h3{font-size:.92rem;line-height:1.25}
+  .tool-card h2{font-size:.92rem;line-height:1.25}
   .tool-card p{font-size:.79rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .tool-tag{font-size:.6rem}
   main.pageview .wrap,#toolView .wrap{padding:6px 18px 4px;margin-top:14px}
@@ -647,7 +682,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
   .dropzone{padding:24px 14px}
   .upload-btn{font-size:1.04rem;min-height:56px;padding:14px 12px}
   .actions .btn{flex:1 1 130px}
-  .tool-head h1{font-size:1.55rem}
+  .tool-head h1,.tool-head h2{font-size:1.55rem}
   .crumb{padding-top:12px}
 }
 
@@ -732,6 +767,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
 </script>
 </head>
 <body>
+<a class="skip-link" href="#tools" data-scroll-tools>Skip to tools</a>
 
 <header class="site">
   <div class="wrap header-in">
@@ -814,13 +850,13 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
       <a class="mm-top" href="#/how">How it works</a>
       <a class="mm-top" href="#/guides">Guides</a>
       <a class="mm-top" href="#/faq">FAQ</a>
-      <div class="mm-group"><h5>PDF tools</h5>
+      <div class="mm-group"><p class="mm-group-title">PDF tools</p>
         <a href="#/tool/merge-pdf">Merge PDF</a><a href="#/tool/split-pdf">Split PDF</a><a href="#/tool/compress-pdf">Compress PDF</a><a href="#/tool/rotate-pdf">Rotate PDF</a><a href="#/tool/delete-pages">Delete Pages</a><a href="#/tool/organize-pdf">Organize Pages</a><a href="#/tool/page-numbers">Add Page Numbers</a><a href="#/tool/watermark-pdf">Add Watermark</a><a href="#/tool/edit-metadata">Edit PDF Metadata</a>
       </div>
-      <div class="mm-group"><h5>Convert</h5>
+      <div class="mm-group"><p class="mm-group-title">Convert</p>
         <a href="#/tool/universal-converter">Universal Converter</a><a href="#/tool/pdf-to-word">PDF to Word</a><a href="#/tool/pdf-to-excel">PDF to Excel</a><a href="#/tool/pdf-to-pptx">PDF to PowerPoint</a><a href="#/tool/word-to-pdf">Word to PDF</a><a href="#/tool/excel-to-pdf">Excel to PDF</a><a href="#/tool/jpg-to-pdf">JPG to PDF</a><a href="#/tool/pdf-to-jpg">PDF to JPG</a><a href="#/tool/pdf-to-text">PDF to Text</a><a href="#/tool/heic-to-jpg">HEIC to JPG</a><a href="#/tool/text-to-pdf">Text to PDF</a>
       </div>
-      <div class="mm-group"><h5>OCR &amp; Image</h5>
+      <div class="mm-group"><p class="mm-group-title">OCR &amp; Image</p>
         <a href="#/tool/ocr-image">OCR Image to Text</a><a href="#/tool/ocr-pdf">OCR PDF to Text</a><a href="#/tool/compress-image">Compress Image</a><a href="#/tool/resize-image">Resize Image</a><a href="#/tool/convert-image">Convert Image</a><a href="#/tool/photo-size">Photo Size Reducer</a>
       </div>
       <p class="mm-note"><span class="dot"></span> Files never leave your device — every tool runs in your browser.</p>
@@ -895,7 +931,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
             </button>
           </div>
         </header>
-        <h1 class="pwh-head" id="pwhHeadR"></h1>
+        <div class="pwh-head" id="pwhHeadR"></div>
         <div class="pwh-foot pwh-fade">
           <p class="pwh-tagline">27 free PDF, image &amp; OCR tools — no Premium, no caps, no watermarks. Everything runs in your browser; your files never leave your device.</p>
           <a class="pwh-cta" href="#tools" data-pwh-cta style="background:linear-gradient(180deg,#2563eb,#1e40af);color:#fff">Browse the tools
@@ -951,7 +987,8 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
       <input id="searchInput" type="search" placeholder="Search tools — try “merge”, “word”, “convert”, “ocr”, “heic”…" aria-label="Search tools" />
     </div>
 
-    <section id="tools">
+    <section id="tools" tabindex="-1">
+      <h1 class="tools-heading" id="free-tools">Free PDF, Image &amp; OCR Tools Online</h1>
       <div class="cats" id="catBar" role="group" aria-label="Filter tools by category">
         <button class="cat-btn active" data-cat="all">All tools</button>
         <button class="cat-btn" data-cat="pdf">PDF tools</button>
@@ -970,7 +1007,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
   <div class="wrap">
     <div class="crumb"><a class="backlink" href="#/">&#8592; All tools</a></div>
     <section class="block" id="how">
-      <h1>How it works</h1>
+      <h2 id="how-it-works">How it works</h2>
       <p class="sub">Most online tools upload your file to a server, process it there, and let you download the result. PDFCraftFree flips that around: the tool itself is downloaded to your browser, and your file never moves.</p>
       <div class="steps">
         <div class="step"><span class="n">Step 1</span><h3>Pick a tool &amp; add your file</h3><p>Drag and drop or tap to browse. The file is read locally by your browser — nothing is sent anywhere.</p></div>
@@ -980,7 +1017,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
     </section>
 
     <section class="block">
-      <h2>Why people switch to PDFCraftFree</h2>
+      <h2 id="why-pdfcraftfree">Why people switch to PDFCraftFree</h2>
       <div class="feat">
         <div class="f"><h3>Free OCR — in 100+ languages</h3><p>OCR is a paid add-on on most sites. Here, image-to-text and scanned-PDF OCR are free in more than 100 languages — English, Urdu, Arabic, Hindi, Persian, Pashto, Sindhi, Punjabi, Bengali and many more.</p></div>
         <div class="f"><h3>Built for Pakistani forms &amp; jobs</h3><p>One-tap presets for CNIC-size photos, passport photos (35×45&nbsp;mm), and “photo under 50&nbsp;KB” requirements on government and job portals.</p></div>
@@ -1001,7 +1038,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
       </aside>
     </section>
     <section class="block" id="hosting">
-      <h2>No database. Nothing stored. Temporary by design.</h2>
+      <h2 id="no-database">No database. Nothing stored. Temporary by design.</h2>
       <p class="sub">PDFCraftFree is a single static site with no backend and no database, so it can be hosted free on Cloudflare Pages or Vercel and still give every visitor unlimited use — there is no server bill per conversion because your own device does the work.</p>
       <div class="steps">
         <div class="step"><span class="n">TEMPORARY</span><h3>Files live in memory only</h3><p>A file you open exists only in your browser tab’s memory while you use the tool. Close the tab and it is gone — nothing is written to any disk, database or cloud storage.</p></div>
@@ -1017,7 +1054,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
   <div class="wrap">
     <div class="crumb"><a class="backlink" href="#/">&#8592; All tools</a></div>
     <section class="block" id="compare">
-      <h1>PDFCraftFree vs iLovePDF — where their free plan ends</h1>
+      <h2 id="vs-ilovepdf">PDFCraftFree vs iLovePDF — where their free plan ends</h2>
       <p class="sub">iLovePDF is a good toolkit, but its free plan is a funnel into Premium: tight file caps, small size limits on the useful converters, and your files processed on their servers. We built the same style of toolkit with those drawbacks removed.</p>
       <div class="cmp-wrap">
         <table class="cmp">
@@ -1045,7 +1082,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
   <div class="wrap">
     <div class="crumb"><a class="backlink" href="#/">&#8592; All tools</a></div>
     <section class="block" id="guides">
-      <h1>Guides &amp; how-tos</h1>
+      <h2 id="guides-heading">Guides &amp; how-tos</h2>
       <p class="sub">Practical walkthroughs for the document tasks students, job applicants and office staff run into every week.</p>
       <div class="guides">
         <article class="guide"><h3>How to merge degree &amp; transcript PDFs for a job application</h3><p>Portals often accept a single PDF. Order your documents the way recruiters expect, merge them, then compress if the upload limit is tight.</p><a href="#/tool/merge-pdf">Open Merge PDF</a></article>
@@ -1066,7 +1103,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
   <div class="wrap">
     <div class="crumb"><a class="backlink" href="#/">&#8592; All tools</a></div>
     <section class="block" id="faq">
-      <h1>Frequently asked questions</h1>
+      <h2 id="faq-heading">Frequently asked questions</h2>
       <p class="sub">PDFCraftFree is a free online toolkit of 27 PDF, image and OCR tools that run entirely in your browser — no signup, no watermark, no file limits, and your files are never uploaded. Short answers to the questions people ask most:</p>
       <div class="faq-list">
 <details class="faq"><summary>What is PDFCraftFree?<span aria-hidden="true">+</span></summary><div class="body">PDFCraftFree is a free online toolkit of 27 PDF, image and OCR tools — merge, split, compress and convert PDFs, Word, Excel, PowerPoint and images, plus OCR in 100+ languages. Every tool runs entirely in your browser: there is no signup, no watermark, no file limit, and your files are never uploaded or stored.</div></details>
@@ -1086,23 +1123,29 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
 <main id="page-legal" class="pageview">
   <div class="wrap">
     <div class="crumb"><a class="backlink" href="#/">&#8592; All tools</a></div>
-    <div class="legal-page"><h1 id="legalPageTitle"></h1><div id="legalPageBody"></div></div>
+    <div class="legal-page"><h2 id="legalPageTitle"></h2><div id="legalPageBody"></div></div>
   </div>
 </main>
 
 <main id="page-details" class="pageview">
   <div class="wrap">
     <div class="crumb"><a class="backlink" href="#/">&#8592; All tools</a> <span id="detailsCrumb"></span></div>
-    <div class="legal-page"><h1 id="detailsTitle"></h1><div id="detailsBody"></div></div>
+    <div class="legal-page"><h2 id="detailsTitle"></h2><div id="detailsBody"></div></div>
   </div>
 </main>
 
 <!-- ============ TOOL VIEW ============ -->
 <main id="toolView">
   <div class="wrap">
-    <div class="crumb"><a class="backlink" href="#/">← All tools</a> <span id="crumbName"></span></div>
+    <nav class="crumb" aria-label="Breadcrumb">
+      <ol class="crumb-list">
+        <li><a href="#/">Home</a></li>
+        <li><a href="#/" data-scroll-tools>Tools</a></li>
+        <li><span id="crumbName" aria-current="page"></span></li>
+      </ol>
+    </nav>
     <div class="tool-head">
-      <h1 id="toolTitle"></h1>
+      <h2 id="toolTitle"></h2>
       <p id="toolDesc"></p>
     </div>
     <div class="workspace" id="workspace">
@@ -1131,13 +1174,13 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
     <div class="footer-wordmark" aria-hidden="true"><svg class="pcf-mark pcf-mark-lg" viewBox="0 0 48 48" focusable="false"><circle cx="24" cy="24" r="21.5" style="fill:var(--brand)"/><circle cx="24" cy="24" r="21.2" fill="none" stroke="rgba(0,0,0,.25)"/><circle cx="24" cy="24" r="18" fill="none" stroke="#fdf6e3" stroke-width="1.3" opacity=".9"/><circle cx="24" cy="24" r="16.1" fill="none" stroke="#d9b45c" stroke-width=".9" stroke-dasharray="2.2 2.6"/><circle cx="8.4" cy="24" r="1.15" fill="#d9b45c"/><circle cx="39.6" cy="24" r="1.15" fill="#d9b45c"/><text x="24" y="28.2" text-anchor="middle" font-family="Lora,Georgia,serif" font-weight="700" font-size="11.5" letter-spacing=".6" fill="#fdf6e3">PCF</text></svg><span>PDF CRAFT FREE</span></div>
     <div class="footer-in">
       <div class="footer-brand">
-        <h4>PDF Craft Free</h4>
+        <h3>PDF Craft Free</h3>
         <p style="color:var(--muted);font-size:.93rem;margin:0;max-width:42ch">Free PDF, image and OCR tools that run entirely in your browser. Built for students, job seekers, offices and anyone who would rather not upload private documents to a stranger’s server.</p>
         <p class="footer-contact"><a href="mailto:contact@pdfcraftfree.online">contact@pdfcraftfree.online</a></p>
         <span class="privacy-pill"><span class="dot"></span> Files never leave your device</span>
       </div>
       <div>
-        <h4>PDF tools</h4>
+        <h3>PDF tools</h3>
         <ul>
           <li><a href="#/tool/merge-pdf">Merge PDF</a></li>
           <li><a href="#/tool/split-pdf">Split PDF</a></li>
@@ -1148,7 +1191,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
         </ul>
       </div>
       <div>
-        <h4>Convert</h4>
+        <h3>Convert</h3>
         <ul>
           <li><a href="#/tool/universal-converter">Universal Converter</a></li>
           <li><a href="#/tool/pdf-to-word">PDF to Word</a></li>
@@ -1160,7 +1203,7 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
         </ul>
       </div>
       <div>
-        <h4>OCR &amp; Image</h4>
+        <h3>OCR &amp; Image</h3>
         <ul>
           <li><a href="#/tool/ocr-image">OCR Image to Text</a></li>
           <li><a href="#/tool/ocr-pdf">OCR PDF to Text</a></li>
@@ -1171,20 +1214,34 @@ footer.site a:hover,footer.site button.linklike:hover{color:var(--header-ink)}
         </ul>
       </div>
       <div>
-        <h4>Site</h4>
+        <h3>Popular tools</h3>
         <ul>
-          <li><button class="linklike" data-legal="about">About</button></li>
-          <li><button class="linklike" data-legal="privacy">Privacy Policy</button></li>
-          <li><button class="linklike" data-legal="terms">Terms of Use</button></li>
-          <li><button class="linklike" data-legal="cookies">Cookie Policy</button></li>
-          <li><button class="linklike" data-legal="disclaimer">Disclaimer</button></li>
-          <li><button class="linklike" data-legal="credits">Open-source credits</button></li>
-          <li><a href="mailto:contact@pdfcraftfree.online">Contact (email)</a></li>
+          <li><a href="/merge-pdf/">Merge PDF</a></li>
+          <li><a href="/compress-pdf/">Compress PDF</a></li>
+          <li><a href="/pdf-to-word/">PDF to Word</a></li>
+          <li><a href="/pdf-to-jpg/">PDF to JPG</a></li>
+          <li><a href="/jpg-to-pdf/">JPG to PDF</a></li>
+          <li><a href="/word-to-pdf/">Word to PDF</a></li>
+          <li><a href="/ocr-pdf/">OCR PDF</a></li>
+          <li><a href="/heic-to-jpg/">HEIC to JPG</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="#/legal/about">About</a></li>
+          <li><a href="mailto:contact@pdfcraftfree.online">Contact</a></li>
+          <li><a href="#/legal/privacy">Privacy Policy</a></li>
+          <li><a href="#/legal/terms">Terms</a></li>
+          <li><a href="#/legal/cookies">Cookie Policy</a></li>
+          <li><a href="#/legal/disclaimer">Disclaimer</a></li>
+          <li><a href="#/legal/credits">Open-source credits</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-note">
       <span>© 2026 PDFCraftFree. Tools run locally in your browser — no files are uploaded or stored.</span>
+      <span>Last updated: <time datetime="2026-12-12">12 December 2026</time></span>
       <span class="mono">pdf-lib · pdf.js · Tesseract.js · JSZip</span>
     </div>
   </div>
@@ -1492,8 +1549,8 @@ function renderGrid(){
     const card = document.createElement('button'); card.className='tool-card'; card.dataset.cat=t.cat;
     card.style.setProperty('--d', (Math.min(count-1, 14) * 0.045) + 's');
     card.setAttribute('aria-label', t.name);
-    card.innerHTML = '<span class="tool-ic">'+ICONS[t.icon]+'</span><h3></h3><p></p>' + (t.hot ? '<span class="tool-tag hot">Popular</span>' : '<span class="tool-tag">'+({pdf:'PDF',ocr:'OCR',image:'Image',convert:'Convert'})[t.cat]+'</span>');
-    card.querySelector('h3').textContent = t.name;
+    card.innerHTML = '<span class="tool-ic">'+ICONS[t.icon]+'</span><h2></h2><p></p>' + (t.hot ? '<span class="tool-tag hot">Popular</span>' : '<span class="tool-tag">'+({pdf:'PDF',ocr:'OCR',image:'Image',convert:'Convert'})[t.cat]+'</span>');
+    card.querySelector('h2').textContent = t.name;
     card.querySelector('p').textContent = t.desc;
     card.addEventListener('click', ()=>{ location.hash = '#/tool/'+t.slug; });
     grid.appendChild(card);
@@ -1589,12 +1646,29 @@ function route(){
 }
 window.addEventListener('hashchange', route);
 
+/* Skip link + breadcrumb "Tools": go home, then scroll to the tools grid
+   (a plain #tools hash would be swallowed by the router). */
+document.querySelectorAll('[data-scroll-tools]').forEach(a=>{
+  a.addEventListener('click', e=>{
+    e.preventDefault();
+    if (location.hash && location.hash !== '#/') { history.pushState(null, '', '#/'); }
+    showHome();
+    applySeo();
+    const t = document.getElementById('tools');
+    if (t){
+      const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      t.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+      t.focus({ preventScroll: true });
+    }
+  });
+});
+
 /* ================= per-route SEO (title, description, canonical, social) =================
    Each hash route gets its own document title and meta description so the
    page a visitor (or a search / AI engine) lands on describes itself. */
 const SEO_HOME = {
   title: 'PDFCraftFree — Free PDF, Image & OCR Tools Online (No Upload)',
-  desc: 'PDFCraftFree — 27 free PDF, image and OCR tools that run 100% in your browser. Merge, split, compress and convert PDF, Word, Excel and images. No signup, no upload, no watermark.'
+  desc: '27 free PDF, image & OCR tools that run 100% in your browser. Merge, split, compress and convert PDF, Word, Excel and images. No signup, no upload.'
 };
 const SEO_PAGES = {
   how:     { title: 'How PDFCraftFree Works — PDF Tools That Run in Your Browser | PDFCraftFree',
@@ -1645,7 +1719,7 @@ function resetState(){ state = { files: [], thumbs: [], marked: new Set(), order
 function openTool(slug){
   const t = toolBySlug[slug]; currentTool = t; resetState();
   hideAll(); $('#toolView').classList.add('on');
-  $('#crumbName').textContent = ' / ' + t.name;
+  $('#crumbName').textContent = t.name;
   $('#toolTitle').textContent = t.name;
   $('#toolDesc').textContent = t.desc;
   $('#runBtn').textContent = runLabel(t);

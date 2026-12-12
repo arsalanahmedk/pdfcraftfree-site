@@ -45,3 +45,33 @@
 
 - Website: https://pdfcraftfree.online
 - Email: contact@pdfcraftfree.online
+
+## Tool pages
+
+- [Merge PDF](https://pdfcraftfree.online/merge-pdf/): Merge several PDF files into one online for free. No upload, no signup, no watermark — files are combined in your browser and never leave your device.
+- [Compress PDF](https://pdfcraftfree.online/compress-pdf/): Compress a PDF online for free to make it smaller for email, WhatsApp or online forms. No upload, no signup, no watermark — compression runs in your browser.
+- [Split PDF](https://pdfcraftfree.online/split-pdf/): Split a PDF online for free: extract page ranges or save every page as its own file. No upload, no signup, no watermark — splitting runs in your browser.
+- [Rotate PDF](https://pdfcraftfree.online/rotate-pdf/): Rotate PDF pages online for free to fix sideways or upside-down scans. No upload, no signup, no watermark — rotation happens in your browser.
+- [PDF to Word](https://pdfcraftfree.online/pdf-to-word/): Convert PDF to Word (DOCX) online for free and edit the text. No upload, no signup, no watermark — conversion runs in your browser, files stay on your device.
+- [PDF to Excel](https://pdfcraftfree.online/pdf-to-excel/): Convert PDF tables to Excel (XLSX) online for free. No upload, no signup, no watermark — conversion runs in your browser and your data stays on your device.
+- [PDF to PowerPoint](https://pdfcraftfree.online/pdf-to-pptx/): Convert PDF to PowerPoint (PPTX) online for free and edit your slides. No upload, no signup, no watermark — conversion runs in your browser.
+- [PDF to JPG](https://pdfcraftfree.online/pdf-to-jpg/): Convert PDF pages to JPG images online for free. No upload, no signup, no watermark — pages are rendered in your browser and downloaded to your device.
+- [PDF to Text](https://pdfcraftfree.online/pdf-to-text/): Extract text from a PDF online for free into plain editable text. No upload, no signup — extraction runs in your browser and the file stays on your device.
+- [Word to PDF](https://pdfcraftfree.online/word-to-pdf/): Convert Word to PDF online for free. No upload, no signup, no watermark — your DOCX is converted in your browser and never leaves your device.
+- [Excel to PDF](https://pdfcraftfree.online/excel-to-pdf/): Convert Excel to PDF online for free. No upload, no signup, no watermark — your spreadsheet is converted in your browser and stays on your device.
+- [JPG to PDF](https://pdfcraftfree.online/jpg-to-pdf/): Convert JPG images to PDF online for free. Combine photos and scans into one PDF with no upload, no signup and no watermark — it all runs in your browser.
+- [Text to PDF](https://pdfcraftfree.online/text-to-pdf/): Turn plain text into a PDF online for free. Paste your text, download a clean PDF. No upload, no signup, no watermark — it runs in your browser.
+- [OCR Image to Text](https://pdfcraftfree.online/ocr-image/): Extract text from an image online for free with OCR in 100+ languages, including Urdu and Arabic. No upload, no signup — recognition runs in your browser.
+- [OCR PDF](https://pdfcraftfree.online/ocr-pdf/): OCR a scanned PDF online for free and extract its text in 100+ languages, including Urdu. No upload, no signup — OCR runs in your browser, files stay private.
+- [Compress Image](https://pdfcraftfree.online/compress-image/): Compress JPG, PNG and WebP images online for free to make them smaller for WhatsApp, email and forms. No upload, no signup — compression runs in your browser.
+- [Convert Image](https://pdfcraftfree.online/convert-image/): Convert images between JPG, PNG and WebP online for free. No upload, no signup, no watermark — conversion runs in your browser and files stay on your device.
+- [Resize Image](https://pdfcraftfree.online/resize-image/): Resize an image online for free to exact pixel dimensions. No upload, no signup, no watermark — resizing runs in your browser and your image stays private.
+- [HEIC to JPG](https://pdfcraftfree.online/heic-to-jpg/): Convert HEIC to JPG online for free so iPhone photos open anywhere. No upload, no signup, no watermark — conversion runs in your browser, photos stay private.
+- [Photo Size](https://pdfcraftfree.online/photo-size/): Resize a photo to passport and application-form size online for free. No upload, no signup — your photo is processed in your browser and never leaves your device.
+- [Organize PDF](https://pdfcraftfree.online/organize-pdf/): Rearrange PDF pages online for free: reorder, rotate and tidy a document. No upload, no signup, no watermark — organizing runs in your browser.
+- [Delete PDF Pages](https://pdfcraftfree.online/delete-pages/): Delete pages from a PDF online for free. Remove blank or unwanted pages with no upload, no signup and no watermark — it runs in your browser.
+- [Add Page Numbers](https://pdfcraftfree.online/page-numbers/): Add page numbers to a PDF online for free. Choose position and style with no upload, no signup and no watermark — numbering runs in your browser.
+- [Watermark PDF](https://pdfcraftfree.online/watermark-pdf/): Add a text watermark to a PDF online for free — DRAFT, CONFIDENTIAL or your name. No upload, no signup — watermarking runs in your browser.
+- [Edit PDF Metadata](https://pdfcraftfree.online/edit-metadata/): Edit PDF metadata online for free: title, author, subject and keywords. No upload, no signup — metadata is changed in your browser, file stays private.
+- [Extract ZIP](https://pdfcraftfree.online/extract-zip/): Extract ZIP files online for free and download the contents. No upload, no signup — unzipping runs in your browser and your archive stays on your device.
+- [Universal Converter](https://pdfcraftfree.online/universal-converter/): Convert files between PDF, Word, Excel, PowerPoint, images and text online for free. No upload, no signup, no watermark — conversion runs in your browser.
