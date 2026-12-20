@@ -221,9 +221,10 @@
 <script src="assets/lib/pptxgen.bundle.js"></script>
 <link rel="stylesheet" href="assets/glass.css">
 <script>
-/* Theme: a saved choice (localStorage "pcf-theme") wins; otherwise follow
-   the system preference. Runs in <head>, before first paint. */
-(function(){var t='light';try{var s=localStorage.getItem('pcf-theme')||localStorage.getItem('pdfcraftfree-theme');if(s==='dark'||s==='light'){t=s;}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){t='dark';}}catch(e){}document.documentElement.setAttribute('data-theme',t);})();
+/* Theme: Light Glass is light-first — first-time visitors get light.
+   A saved choice (localStorage "pcf-theme") wins. The system preference
+   does not force dark. Runs in <head>, before first paint. */
+(function(){var t='light';try{var s=localStorage.getItem('pcf-theme')||localStorage.getItem('pdfcraftfree-theme');if(s==='dark'||s==='light'){t=s;}}catch(e){}document.documentElement.setAttribute('data-theme',t);})();
 </script>
 </head>
 <body>
@@ -1267,7 +1268,7 @@ function buildInput(t){
   }
   const dz = document.createElement('div'); dz.className='dropzone'; dz.setAttribute('role','button'); dz.setAttribute('tabindex','0');
   dz.innerHTML = '<div class="big">Drop your file'+(t.multi?'s':'')+' here, or tap to browse</div><p>'+(t.accept==='image/*' ? 'JPG, PNG or WebP' : t.accept==='.pdf' ? 'PDF files' : t.accept) + ' · no size or count limit · held in memory only, never stored</p>';
-  const input = document.createElement('input'); input.type='file'; input.accept=t.accept; if(t.multi) input.multiple=true;
+  const input = document.createElement('input'); input.type='file'; input.accept=t.accept; if(t.multi) input.multiple=true; input.className='file-input-hidden'; input.tabIndex=-1; input.setAttribute('aria-hidden','true');
   dz.appendChild(input);
   dz.addEventListener('click', ()=>input.click());
   dz.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); input.click(); }});
@@ -2215,12 +2216,22 @@ route();
   var toolsMenu = document.getElementById("toolsMenu");
   if (wrap && menuBtn && toolsMenu) {
     var timer = null;
+    var pinned = false;
     var setOpen = function (open) {
+      if (!open) pinned = false;
       toolsMenu.classList.toggle("open", open);
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
     };
     menuBtn.addEventListener("click", function () {
-      setOpen(!toolsMenu.classList.contains("open"));
+      window.clearTimeout(timer);
+      /* Hover may already have opened the panel: the first click pins it
+         open instead of toggling it shut. A click while pinned closes. */
+      if (toolsMenu.classList.contains("open") && !pinned) {
+        pinned = true;
+      } else {
+        setOpen(!toolsMenu.classList.contains("open"));
+        pinned = toolsMenu.classList.contains("open");
+      }
     });
     wrap.addEventListener("mouseenter", function () {
       window.clearTimeout(timer);
@@ -2228,7 +2239,7 @@ route();
     });
     wrap.addEventListener("mouseleave", function () {
       window.clearTimeout(timer);
-      timer = window.setTimeout(function () { setOpen(false); }, 160);
+      if (!pinned) timer = window.setTimeout(function () { setOpen(false); }, 160);
     });
     document.addEventListener("click", function (e) {
       if (!wrap.contains(e.target)) setOpen(false);
