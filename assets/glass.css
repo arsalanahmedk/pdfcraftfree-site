@@ -1025,3 +1025,7 @@ ol.steps,ul.points{padding-left:24px;display:grid;gap:8px;color:var(--muted);max
 .legal-page a,.tool-content a,.panel-card a:not(.cta),.block a:not(.btn){text-decoration:underline;text-underline-offset:3px}
 /* JS adds .ready to the converter upload status; it had no style */
 .upload-status.ready{color:var(--indigo);font-weight:600}
+
+/* cta-button fix v5: white text must win in every state */
+.panel-card a.cta,.panel-card a.cta:visited,.panel-card a.cta:hover,.panel-card a.cta:active{color:#FFFFFF;text-decoration:none}
+[data-theme="dark"] .panel-card a.cta,[data-theme="dark"] .panel-card a.cta:visited,[data-theme="dark"] .panel-card a.cta:hover{color:#082F49}

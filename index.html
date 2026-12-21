@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta name="google-adsense-account" content="ca-pub-4089404534874831">
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Free PDF, Image &amp; OCR Tools Online — No Upload</title>
@@ -212,7 +211,7 @@
      They are NOT loaded upfront: the app script lazy-loads only the engine(s) a
      tool needs, when that tool is opened (see ensureLibs / TOOL_LIBS below), so
      the homepage ships no library bytes. -->
-<link rel="stylesheet" href="assets/glass.css?v=4">
+<link rel="stylesheet" href="assets/glass.css?v=5">
 <script>
 /* Theme: Light Glass is light-first — first-time visitors get light.
    A saved choice (localStorage "pcf-theme") wins. The system preference
@@ -491,23 +490,6 @@
         <li><a href="/ocr-pdf/">OCR PDF</a> — extract text from scanned PDFs in 100+ languages.</li>
         <li><a href="/heic-to-jpg/">HEIC to JPG</a> — convert iPhone HEIC photos to JPG that opens anywhere.</li>
       </ul>
-      </div>
-    </div>
-  </section>
-<section id="home-guides" aria-labelledby="home-guides-heading">
-    <div class="container">
-      <div class="sec-head">
-        <p class="eyebrow">Guides</p>
-        <h2 id="home-guides-heading">Step-by-step guides for everyday document tasks</h2>
-        <p>Practical walkthroughs for the size limits, form photos and scanned pages students, job applicants and office staff run into every week.</p>
-      </div>
-      <div class="guides">
-        <article class="guide"><h3>Resize your photo &amp; signature for online forms</h3><p>CNIC, passport and &ldquo;under 50 KB&rdquo; photo rules explained &mdash; with the exact pixel sizes portals in Pakistan ask for.</p><a href="/guides/photo-size-under-50kb/">Read the guide</a></article>
-        <article class="guide"><h3>How to reduce a PDF below 2 MB (or 200 KB)</h3><p>Size limits differ per portal. Learn the quality-vs-size trade-off and which compression level keeps text readable.</p><a href="/guides/compress-pdf-for-online-forms/">Read the guide</a></article>
-        <article class="guide"><h3>How to merge degree &amp; transcript PDFs for a job application</h3><p>Portals often accept a single PDF. Order your documents the way recruiters expect, merge them, then compress if the upload limit is tight.</p><a href="/guides/merge-pdf-for-job-applications/">Read the guide</a></article>
-        <article class="guide"><h3>Urdu OCR: turning scanned Urdu documents into text</h3><p>Scanned Urdu pages use Nastaliq script, which is harder for OCR. Tips on scan quality, DPI and language selection for best results.</p><a href="/guides/urdu-ocr-extract-text/">Read the guide</a></article>
-        <article class="guide"><h3>Convert a PDF to Word &mdash; free, without uploading it</h3><p>Server tools cap free PDF-to-Word conversion at one small file. Here the conversion happens in your browser, so the document never leaves your device.</p><a href="/guides/pdf-to-word-free-no-upload/">Read the guide</a></article>
-        <article class="guide"><h3>Browse all guides</h3><p>Every walkthrough in one place, each linked to the free tool that does the job in your browser.</p><a href="/guides/">See all guides</a></article>
       </div>
     </div>
   </section>
@@ -2387,11 +2369,6 @@ route();
       if (e.target.closest("a") || e.target.closest("[data-menu-cat]")) setMenu(false);
     });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
-    /* Route changes (incl. direct hash URLs) must not leave menus overlaid. */
-    window.addEventListener("hashchange", function () {
-      setMenu(false);
-      if (window.__pcfCloseToolsMenu) window.__pcfCloseToolsMenu();
-    });
   }
   /* All-tools mega-dropdown: hover intent + click + Escape */
   var wrap = document.getElementById("toolsDropWrap");
