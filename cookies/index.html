@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-4089404534874831">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cookie Policy | PDFCraftFree — Analytics &amp; Ads Cookies</title>
 <meta name="color-scheme" content="light dark">
@@ -135,7 +136,7 @@
 <h2>Analytics cookies</h2>
 <p>We use Google Analytics to measure, in aggregate, how the site and its tools are used. Analytics cookies help us see which tools are popular and where visitors run into problems. They do not contain your files or document contents.</p>
 <h2>Advertising cookies</h2>
-<p>This site shows advertisements, including ads served by <b>Google AdSense</b>. Google and other third-party vendors use cookies to serve and measure ads, including personalised ads based on your prior visits to this website and other websites. These cookies may be set by Google or by other advertising partners when ads are shown.</p>
+<p>This site may show advertisements, including ads served by <b>Google AdSense</b> when ads are enabled. Google and other third-party vendors use cookies to serve and measure ads, including personalised ads based on your prior visits to this website and other websites. These cookies may be set by Google or by other advertising partners when ads are shown.</p>
 <h2>Your choices</h2>
 <ul class="points">
 <li>Opt out of personalised advertising in <a href="https://adssettings.google.com">Google Ads Settings</a>.</li>
@@ -284,8 +285,8 @@
   }
   function showBanner(focusFirst) { banner.hidden = false; if (focusFirst) accept.focus(); }
   if (!savedChoice()) showBanner(false);
-  accept.addEventListener("click", function () { saveChoice("accepted"); });
-  decline.addEventListener("click", function () { saveChoice("declined"); });
+  accept.addEventListener("click", function () { saveChoice("accepted"); if (window.gtag) gtag("consent", "update", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" }); });
+  decline.addEventListener("click", function () { saveChoice("declined"); if (window.gtag) gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" }); });
   if (settings) settings.addEventListener("click", function () { showBanner(true); });
 })();
 </script>

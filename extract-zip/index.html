@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-4089404534874831">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Extract ZIP Online Free — Unzip in Your Browser</title>
 <meta name="color-scheme" content="light dark">
@@ -128,6 +129,7 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/">Tools</a> <span aria-hidden="true">/</span> <span aria-current="page">Extract ZIP</span></nav>
     <section class="panel-card glass">
       <h1 id="top">Extract ZIP online — free, no upload</h1>
+<p>Decompress and unzip ZIP files online, free, without uploading them.</p>
       <p class="lead">Open a ZIP archive and download the files inside without installing WinRAR or any other software — useful on locked-down office or university computers. Extraction runs in your browser, so the archive is never uploaded.</p>
       <a class="cta" href="https://pdfcraftfree.online/#/tool/extract-zip">Open Extract ZIP — Free</a>
       <div class="badges"><span>No upload</span><span>No signup</span><span>No watermark</span><span>100% free</span></div>
@@ -306,8 +308,8 @@
   }
   function showBanner(focusFirst) { banner.hidden = false; if (focusFirst) accept.focus(); }
   if (!savedChoice()) showBanner(false);
-  accept.addEventListener("click", function () { saveChoice("accepted"); });
-  decline.addEventListener("click", function () { saveChoice("declined"); });
+  accept.addEventListener("click", function () { saveChoice("accepted"); if (window.gtag) gtag("consent", "update", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" }); });
+  decline.addEventListener("click", function () { saveChoice("declined"); if (window.gtag) gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" }); });
   if (settings) settings.addEventListener("click", function () { showBanner(true); });
 })();
 </script>

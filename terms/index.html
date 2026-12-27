@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-4089404534874831">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Terms of Use | PDFCraftFree — Free Browser PDF Tools</title>
 <meta name="color-scheme" content="light dark">
@@ -138,7 +139,7 @@
 </ul>
 <h2>Your files and responsibilities</h2>
 <ul class="points">
-<li>Only process files you own or have the right to modify. Unlock-type features, where offered, are for your own documents only.</li>
+<li>Only process files you own or have the right to modify.</li>
 <li>Do not use the tools for unlawful purposes.</li>
 <li>Because processing happens on your device, we are not responsible for data loss — always keep your original file until you have checked the result.</li>
 </ul>
@@ -287,8 +288,8 @@
   }
   function showBanner(focusFirst) { banner.hidden = false; if (focusFirst) accept.focus(); }
   if (!savedChoice()) showBanner(false);
-  accept.addEventListener("click", function () { saveChoice("accepted"); });
-  decline.addEventListener("click", function () { saveChoice("declined"); });
+  accept.addEventListener("click", function () { saveChoice("accepted"); if (window.gtag) gtag("consent", "update", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" }); });
+  decline.addEventListener("click", function () { saveChoice("declined"); if (window.gtag) gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" }); });
   if (settings) settings.addEventListener("click", function () { showBanner(true); });
 })();
 </script>

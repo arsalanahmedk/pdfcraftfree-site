@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-4089404534874831">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy | PDFCraftFree — No Upload, Ever</title>
 <meta name="color-scheme" content="light dark">
@@ -131,9 +132,9 @@
 
 <p><b>Your files:</b> all processing happens locally in your browser. Files you open with our tools are never uploaded, transmitted, stored or logged by us — we operate no file-processing server, and the contents of your documents never reach us.</p>
 <h2>What we can see</h2>
-<p>Like any website, our hosting may record standard technical logs (such as page URLs and browser type) for security and reliability. These logs never contain your file names, contents or OCR results. We also use Google Analytics to understand, in aggregate, which tools are used; analytics data does not include your files or their contents.</p>
+<p>Like any website, our hosting may record standard technical logs (such as page URLs and browser type) for security and reliability. These logs never contain your file names, contents or OCR results. We also use Google Analytics to understand, in aggregate, which tools are used; analytics data does not include your files or their contents. Like most websites, technical data such as your IP address, browser and device identifiers may be processed by our hosting provider, Google Analytics, Google Fonts, and the OCR language-data service your browser contacts when you use OCR; none of these receive your file contents.</p>
 <h2>Advertising</h2>
-<p>This site shows advertisements, including ads served by <b>Google AdSense</b>. Google and other third-party vendors use cookies to serve ads based on your prior visits to this website and other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.</p>
+<p>This site may show advertisements, including ads served by <b>Google AdSense</b> when ads are enabled. Google and other third-party vendors use cookies to serve ads based on your prior visits to this website and other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.</p>
 <p>You can opt out of personalised advertising by visiting <a href="https://adssettings.google.com">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalised advertising by visiting <a href="https://www.aboutads.info/choices/">aboutads.info</a>. For more about how Google uses data from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites">Google's partner-sites policy</a>.</p>
 <h2>Cookies and local storage</h2>
 <p>The tools themselves need no cookies to work. The site stores your light/dark theme preference in your browser's local storage. Advertising and analytics cookies are described in our <a href="/cookies/">Cookie Policy</a>; tool functionality never depends on them, and you can block or clear cookies in your browser at any time.</p>
@@ -284,8 +285,8 @@
   }
   function showBanner(focusFirst) { banner.hidden = false; if (focusFirst) accept.focus(); }
   if (!savedChoice()) showBanner(false);
-  accept.addEventListener("click", function () { saveChoice("accepted"); });
-  decline.addEventListener("click", function () { saveChoice("declined"); });
+  accept.addEventListener("click", function () { saveChoice("accepted"); if (window.gtag) gtag("consent", "update", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" }); });
+  decline.addEventListener("click", function () { saveChoice("declined"); if (window.gtag) gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" }); });
   if (settings) settings.addEventListener("click", function () { showBanner(true); });
 })();
 </script>

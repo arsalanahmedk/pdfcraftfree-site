@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-4089404534874831">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Edit PDF Metadata Online Free — Title &amp; Author</title>
 <meta name="color-scheme" content="light dark">
@@ -306,8 +307,8 @@
   }
   function showBanner(focusFirst) { banner.hidden = false; if (focusFirst) accept.focus(); }
   if (!savedChoice()) showBanner(false);
-  accept.addEventListener("click", function () { saveChoice("accepted"); });
-  decline.addEventListener("click", function () { saveChoice("declined"); });
+  accept.addEventListener("click", function () { saveChoice("accepted"); if (window.gtag) gtag("consent", "update", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" }); });
+  decline.addEventListener("click", function () { saveChoice("declined"); if (window.gtag) gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" }); });
   if (settings) settings.addEventListener("click", function () { showBanner(true); });
 })();
 </script>
