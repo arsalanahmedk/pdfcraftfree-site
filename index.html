@@ -29,8 +29,7 @@
 <meta name="twitter:image" content="https://pdfcraftfree.online/assets/og-image.png" />
 <meta name="twitter:image:alt" content="PDFCraftFree — free PDF tools that never see your files. 27 tools, no upload, no signup." />
 <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/favicon.svg" />
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -58,8 +57,11 @@
       "contactPoint": {
         "@type": "ContactPoint",
         "email": "contact@pdfcraftfree.online",
-        "contactType": "customer support"
-      }
+        "contactType": "customer support",
+        "availableLanguage": "English"
+      },
+      "slogan": "Free PDF tools that never see your files.",
+      "areaServed": "Worldwide"
     },
     {
       "@type": "WebSite",
@@ -70,6 +72,9 @@
       "inLanguage": "en",
       "description": "27 free PDF, image and OCR tools that run 100% in your browser. No signup, no upload, no watermark, no file limits.",
       "publisher": {
+        "@id": "https://pdfcraftfree.online/#organization"
+      },
+      "copyrightHolder": {
         "@id": "https://pdfcraftfree.online/#organization"
       }
     },
@@ -90,7 +95,17 @@
       },
       "description": "PDFCraftFree is a free online toolkit of 27 PDF, image and OCR tools. Every tool runs entirely in the visitor's browser — files are never uploaded, stored or kept in a database. There is no Premium plan, no signup, no watermark and no file-size, file-count or daily limit; the only limit is the device's own memory.",
       "featureList": "Merge PDF, Split PDF, Compress PDF, Rotate PDF, Delete Pages, Organize Pages, Add Page Numbers, Add Watermark, Edit PDF Metadata, Universal Converter, Extract ZIP, PDF to Word, PDF to Excel, PDF to PowerPoint, Word to PDF, Excel to PDF, JPG to PDF, PDF to JPG, PDF to Text, Text to PDF, HEIC to JPG, OCR Image to Text in 100+ languages, OCR PDF to Text, Compress Image, Resize Image, Convert Image, Photo and Signature Size Reducer",
-      "screenshot": "https://pdfcraftfree.online/assets/og-image.png"
+      "screenshot": "https://pdfcraftfree.online/assets/og-image.png",
+      "applicationSubCategory": "PDF, image and OCR tools",
+      "downloadUrl": "https://pdfcraftfree.online/",
+      "installUrl": "https://pdfcraftfree.online/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://pdfcraftfree.online/#organization"
+      },
+      "author": {
+        "@id": "https://pdfcraftfree.online/#organization"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -180,8 +195,28 @@
             "@type": "Answer",
             "text": "Yes — and the no-upload design is exactly why many people prefer it for contracts, ID documents and financial statements. Nothing about your file (name, contents or metadata) is sent to us or any third party."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Which PDF tools are included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The toolkit covers everyday document work: merge, split, compress, rotate and organise PDFs, convert between PDF, Word, Excel, PowerPoint, images and text, and read scanned pages with OCR in more than 100 languages. Image tools compress, resize and convert pictures, including photo and signature size reduction for online forms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does PDFCraftFree work on a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every tool runs in a modern phone browser, so you can merge, compress, convert or scan documents without installing an app. Because processing happens on the phone itself, very large files depend on its memory and speed. For heavy documents, a laptop will usually finish the same job faster."
+          }
         }
-      ]
+      ],
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pdfcraftfree.online/#website"
+      }
     },
     {
       "@type": "WebPage",
@@ -200,18 +235,20 @@
         "@id": "https://pdfcraftfree.online/#organization"
       },
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-27",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
           ".hero-sub",
           "#tools-heading"
         ]
+      },
+      "breadcrumb": {
+        "@id": "https://pdfcraftfree.online/#breadcrumbs"
       }
     }
   ]
-}
-</script>
+}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTQMSKNV9Q"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -238,7 +275,7 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#homeView">Skip to content</a>
+<a class="skip skip-link" href="#main-content">Skip to main content</a>
 <div class="mesh" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="grain" aria-hidden="true"></div>
 
@@ -321,7 +358,7 @@
   </div>
 </header>
 
-<main id="homeView" tabindex="-1">
+<main id="homeView" tabindex="-1"><span id="main-content" tabindex="-1"></span>
 <section class="hero">
     <div class="container">
       <p class="badge glass rise"><i aria-hidden="true"></i>27 tools · 100% in your browser</p>
@@ -531,24 +568,32 @@
       <div class="faq-head">
         <p class="eyebrow">Questions</p>
         <h2 id="faq-heading">Straight answers</h2>
-        <p>The four things people ask before trusting a free tool with a real document.</p>
+        <p>The questions people ask before trusting a free tool with a real document.</p>
       </div>
       <div class="faq-list">
         <div class="qa glass">
           <h3><button class="qa-btn" type="button" aria-expanded="false" aria-controls="qa-1">Is PDFCraftFree really free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
-          <div class="qa-panel" id="qa-1"><div><p>Yes. All 27 tools are completely free — no Premium plan, no paid features, no daily limits and no watermarks on your files.</p></div></div>
+          <div class="qa-panel" id="qa-1"><div><p>Yes. All 27 tools are completely free, with no Premium plan, no paid features, no daily limits and no watermarks on your files. The site is planned to be supported by advertising placed away from the tools, so nothing you download ever sits behind a paywall or an unlock button.</p></div></div>
         </div>
         <div class="qa glass">
           <h3><button class="qa-btn" type="button" aria-expanded="false" aria-controls="qa-2">Are my files uploaded anywhere?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
-          <div class="qa-panel" id="qa-2"><div><p>No. Every tool runs with JavaScript inside your browser tab. You can verify it yourself: open DevTools, go to the Network tab, and process a file — no request carries your file anywhere.</p></div></div>
+          <div class="qa-panel" id="qa-2"><div><p>No. Every tool runs with JavaScript inside your browser tab, so your document is processed on your own device and never sent to a server. You can verify this yourself: open DevTools, choose the Network tab, and process a file — no request carries your file anywhere at all.</p></div></div>
         </div>
         <div class="qa glass">
           <h3><button class="qa-btn" type="button" aria-expanded="false" aria-controls="qa-3">Is there a file size or count limit?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
-          <div class="qa-panel" id="qa-3"><div><p>There is no artificial cap. Because your own device does the processing, the only limit is its memory — add as many files as it can handle.</p></div></div>
+          <div class="qa-panel" id="qa-3"><div><p>There is no artificial cap on file size, file count or conversions per day. Because your own device does the processing, the only real limit is its memory, so a very large PDF on a low-memory phone may be slow. On a typical laptop, files of several hundred megabytes are fine.</p></div></div>
         </div>
         <div class="qa glass">
           <h3><button class="qa-btn" type="button" aria-expanded="false" aria-controls="qa-4">Do I need an account?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
-          <div class="qa-panel" id="qa-4"><div><p>No signup, no email, no password. Open a tool, add your file, download the result.</p></div></div>
+          <div class="qa-panel" id="qa-4"><div><p>No. There is no signup, no email address and no password to remember, because the tools need no account to work. Simply open a tool, add your file, adjust any options, and download the finished result straight back to your device. Nothing is stored, so there is nothing to cancel later.</p></div></div>
+        </div>
+        <div class="qa glass">
+          <h3><button class="qa-btn" type="button" aria-expanded="false" aria-controls="qa-5">Which PDF tools are included?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+          <div class="qa-panel" id="qa-5"><div><p>The toolkit covers everyday document work: merge, split, compress, rotate and organise PDFs, convert between PDF, Word, Excel, PowerPoint, images and text, and read scanned pages with OCR in more than 100 languages. Image tools compress, resize and convert pictures, including photo and signature size reduction for online forms.</p></div></div>
+        </div>
+        <div class="qa glass">
+          <h3><button class="qa-btn" type="button" aria-expanded="false" aria-controls="qa-6">Does PDFCraftFree work on a phone?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+          <div class="qa-panel" id="qa-6"><div><p>Yes. Every tool runs in a modern phone browser, so you can merge, compress, convert or scan documents without installing an app. Because processing happens on the phone itself, very large files depend on its memory and speed. For heavy documents, a laptop will usually finish the same job faster.</p></div></div>
         </div>
       </div>
     </div>
