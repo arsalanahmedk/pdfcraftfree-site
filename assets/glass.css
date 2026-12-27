@@ -407,10 +407,9 @@ header{position:sticky;top:16px;z-index:50;padding-top:16px}
 .qa-btn:hover{color:var(--accent-deep)}
 .qa-btn svg{width:20px;height:20px;color:var(--accent);flex:none;transition:transform .25s var(--ease-out)}
 .qa-btn[aria-expanded="true"] svg{transform:rotate(45deg)}
-.qa-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s var(--ease-out)}
-.qa-panel>div{overflow:hidden;min-height:0}
-.qa.open .qa-panel{grid-template-rows:1fr}
-.qa-panel p{padding:0 24px 24px;color:var(--muted);max-width:64ch}
+p.qa-panel{padding:0 24px 24px;color:var(--muted);max-width:64ch;margin:0}
+.js p.qa-panel{display:none}
+.js .qa.open p.qa-panel{display:block}
 
 /* ---- footer: clean finished footer, no clipped wordmark or bottom bar ---- */
 footer{padding-block:64px;border-top:1px solid var(--line);position:relative;
@@ -504,7 +503,7 @@ footer{padding-block:64px;border-top:1px solid var(--line);position:relative;
   .app-actions .btns{margin-left:0;flex-direction:column}
   .app-actions .btns .btn{width:100%}
   .qa-btn{padding-inline:16px;font-size:16px}
-  .qa-panel p{padding-inline:16px}
+  p.qa-panel{padding-inline:16px}
   .foot-grid{grid-template-columns:1fr;gap:32px}
 }
 
@@ -1064,3 +1063,10 @@ table.facts-table caption{text-align:left;font-weight:700;padding:8px 0}
 table.facts-table th,table.facts-table td{text-align:left;padding:12px 16px;border:1px solid var(--border,rgba(100,140,180,.25));vertical-align:top}
 table.facts-table thead th{background:rgba(56,150,240,.08)}
 @media (max-width:640px){table.facts-table th,table.facts-table td{padding:8px}}
+
+/* FAQ accordion (heading + answer paragraph) on tool/guide pages */
+.panel-card .qa{border-top:1px solid var(--line)}
+.panel-card .qa>h3{font-size:16px;margin:0}
+.panel-card .qa-btn{min-height:48px;padding:12px 4px;font-size:16px}
+.panel-card p.qa-panel{padding:0 4px 16px;max-width:72ch}
+.faq-list .qa{border-radius:16px}
