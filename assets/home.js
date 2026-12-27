@@ -551,8 +551,8 @@ document.querySelectorAll('[data-scroll-tools]').forEach(a=>{
    Each hash route gets its own document title and meta description so the
    page a visitor (or a search / AI engine) lands on describes itself. */
 const SEO_HOME = {
-  title: 'Free PDF, Image & OCR Tools Online — No Upload',
-  desc: '27 free PDF, image & OCR tools that run 100% in your browser — files never leave your device. No upload, no signup, no watermark, no daily limit.'
+  title: 'Free PDF File Tools — Merge Pages, Convert to Text',
+  desc: 'Merge PDF pages, compress a document file, convert PDF to Word or extract text free online — 27 browser tools. No upload, signup, watermark or daily limit.'
 };
 const SEO_PAGES = {
   how:     { title: 'How PDFCraftFree Works — PDF Tools That Run in Your Browser | PDFCraftFree',
