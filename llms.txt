@@ -1,56 +1,53 @@
 # PDFCraftFree
 
-> 27 free PDF, image and OCR tools that run entirely in your browser. Files are processed on your device and are not uploaded to a server. No signup, no watermark.
+> 27 free PDF, image and OCR tools that run entirely in your browser. Files are processed on your device and are not uploaded to a server. No signup, no watermark, no daily limit.
+
+PDFCraftFree is a free online toolkit operated by Arsalan Ahmed Khan in Pakistan. Every tool runs with JavaScript in the visitor's browser tab, so documents are never uploaded, stored or kept in a database. Honest limits: very large files depend on device memory; OCR accuracy depends on scan quality and language data may be fetched by the browser when OCR is used; converted documents may need formatting checks before official submission. Last reviewed 27 December 2026.
 
 ## Tools
-- https://pdfcraftfree.online/compress-image/
-- https://pdfcraftfree.online/compress-pdf/
-- https://pdfcraftfree.online/convert-image/
-- https://pdfcraftfree.online/delete-pages/
-- https://pdfcraftfree.online/edit-metadata/
-- https://pdfcraftfree.online/excel-to-pdf/
-- https://pdfcraftfree.online/extract-zip/
-- https://pdfcraftfree.online/heic-to-jpg/
-- https://pdfcraftfree.online/jpg-to-pdf/
-- https://pdfcraftfree.online/merge-pdf/
-- https://pdfcraftfree.online/ocr-image/
-- https://pdfcraftfree.online/ocr-pdf/
-- https://pdfcraftfree.online/organize-pdf/
-- https://pdfcraftfree.online/page-numbers/
-- https://pdfcraftfree.online/pdf-to-excel/
-- https://pdfcraftfree.online/pdf-to-jpg/
-- https://pdfcraftfree.online/pdf-to-pptx/
-- https://pdfcraftfree.online/pdf-to-text/
-- https://pdfcraftfree.online/pdf-to-word/
-- https://pdfcraftfree.online/photo-size/
-- https://pdfcraftfree.online/resize-image/
-- https://pdfcraftfree.online/rotate-pdf/
-- https://pdfcraftfree.online/split-pdf/
-- https://pdfcraftfree.online/text-to-pdf/
-- https://pdfcraftfree.online/universal-converter/
-- https://pdfcraftfree.online/watermark-pdf/
-- https://pdfcraftfree.online/word-to-pdf/
+- [Merge PDF Online Free — No Upload, No Signup](https://pdfcraftfree.online/merge-pdf/): Combine PDF files into one in your browser. Free, no upload, no signup, no watermark — reorder files, then download one merged PDF.
+- [Split PDF Online Free — Extract Pages, No Upload](https://pdfcraftfree.online/split-pdf/): Split a PDF online free: extract page ranges like 1-3, 5 or save every page separately. No upload, no signup, no watermark.
+- [Compress PDF Online Free — Reduce File Size, No Upload](https://pdfcraftfree.online/compress-pdf/): Compress a PDF online free to fit portal, email or WhatsApp limits. Runs in your browser — no upload, no signup, no watermark.
+- [Rotate PDF Online Free — Fix Sideways Pages](https://pdfcraftfree.online/rotate-pdf/): Rotate PDF pages online free and save the fix permanently. No upload, no signup — sideways scans open the right way everywhere.
+- [Delete PDF Pages Online Free — No Upload](https://pdfcraftfree.online/delete-pages/): Delete blank or unwanted pages from a PDF online free, with thumbnails. No upload, no signup, no watermark — original file unchanged.
+- [Organize PDF Online Free — Rearrange Pages](https://pdfcraftfree.online/organize-pdf/): Rearrange PDF pages online free with thumbnails: move pages into the right order and save. No upload, no signup, no watermark.
+- [Add Page Numbers to PDF Online Free — No Upload](https://pdfcraftfree.online/page-numbers/): Add page numbers to a PDF online free: choose position, format and starting number. No upload, no signup, no watermark.
+- [Watermark PDF Online Free — Add Text Watermark](https://pdfcraftfree.online/watermark-pdf/): Add a text watermark to a PDF online free — CONFIDENTIAL, DRAFT or your name on every page. No upload, no signup.
+- [Edit PDF Metadata Online Free — Title & Author](https://pdfcraftfree.online/edit-metadata/): Edit PDF metadata online free: title, author, subject and keywords, changed in your browser. No upload, no signup.
+- [Universal File Converter Online Free — No Upload](https://pdfcraftfree.online/universal-converter/): Convert PDF, Word, Excel, PowerPoint, images and text online free in your browser. No upload, no signup, no watermark.
+- [Extract ZIP Online Free — Unzip in Your Browser](https://pdfcraftfree.online/extract-zip/): Extract ZIP files online free and download the contents, one by one. No upload, no signup, no software to install.
+- [PDF to Word Converter Online Free — No Upload](https://pdfcraftfree.online/pdf-to-word/): Convert PDF to editable Word (DOCX) online free, with no 15 MB cap. No upload, no signup, no watermark — runs in your browser.
+- [PDF to Excel Converter Online Free — No Upload](https://pdfcraftfree.online/pdf-to-excel/): Convert PDF tables to Excel (XLSX) online free, one sheet per page or combined. No upload — bank statements stay on your device.
+- [PDF to PowerPoint Online Free — PDF to PPTX](https://pdfcraftfree.online/pdf-to-pptx/): Convert PDF to PowerPoint (PPTX) online free, one slide per page. No upload, no signup, no watermark — runs in your browser.
+- [Word to PDF Converter Online Free — No Upload](https://pdfcraftfree.online/word-to-pdf/): Convert Word (DOCX) to PDF online free in your browser. No upload, no signup, no watermark — headings and paragraphs preserved.
+- [Excel to PDF Converter Online Free — XLSX & CSV](https://pdfcraftfree.online/excel-to-pdf/): Convert Excel (XLSX, XLS) or CSV to a readable PDF online free, right in your browser. No upload, no signup, no watermark and no file limit.
+- [JPG to PDF Converter Online Free — Photos to PDF](https://pdfcraftfree.online/jpg-to-pdf/): Convert JPG, PNG and WebP photos to one PDF online free, in your order, A4 or fit-to-image. No upload, no signup, no watermark.
+- [PDF to JPG Converter Online Free — No Upload](https://pdfcraftfree.online/pdf-to-jpg/): Convert PDF pages to JPG or PNG images online free at your chosen DPI, packed as ZIP. No upload, no signup, no watermark.
+- [PDF to Text Online Free — Extract Text, No Upload](https://pdfcraftfree.online/pdf-to-text/): Extract text from a PDF online free into an editable .txt file. No upload, no signup — for scanned PDFs, use OCR instead.
+- [HEIC to JPG Converter Online Free — iPhone Photos](https://pdfcraftfree.online/heic-to-jpg/): Convert iPhone HEIC photos to JPG online free so they open on Windows, Android and portals. No upload, no signup, no watermark.
+- [Text to PDF Online Free — Paste Text, Get PDF](https://pdfcraftfree.online/text-to-pdf/): Turn plain text into a clean PDF online free: paste your text, add a title, download. No upload, no signup, no watermark.
+- [Compress Image Online Free — Reduce JPG & PNG Size](https://pdfcraftfree.online/compress-image/): Compress JPG, PNG and WebP images online free with a quality slider for WhatsApp, email and forms. No upload, no signup.
+- [Resize Image Online Free — Passport Photo Sizes](https://pdfcraftfree.online/resize-image/): Resize an image online free to exact pixels, with passport-portal 350x467 and passport 35x45mm (413x531) presets. No upload, no signup.
+- [Convert Image Online Free — JPG, PNG, WebP](https://pdfcraftfree.online/convert-image/): Convert images between JPG, PNG and WebP online free, with quality control. No upload, no signup, no watermark.
+- [Photo Size Reducer Online — Under 50KB, Free](https://pdfcraftfree.online/photo-size/): Shrink a photo or signature to an exact KB target — 20, 50, 100 or 200KB — for job and admission forms. Free, no upload.
+- [OCR Image to Text Online Free — Urdu & 100+ Languages](https://pdfcraftfree.online/ocr-image/): Extract text from a photo or screenshot online free with OCR in 100+ languages, including Urdu and Arabic. No upload, no signup.
+- [OCR PDF Online Free — Scanned PDF to Text](https://pdfcraftfree.online/ocr-pdf/): OCR a scanned PDF online free and extract its text page by page, in 100+ languages including Urdu. No upload, no signup.
 
 ## Guides
-- https://pdfcraftfree.online/guides/
-- https://pdfcraftfree.online/guides/compress-pdf-for-online-forms/
-- https://pdfcraftfree.online/guides/merge-pdf-for-job-applications/
-- https://pdfcraftfree.online/guides/pdf-to-word-free-no-upload/
-- https://pdfcraftfree.online/guides/photo-size-under-50kb/
-- https://pdfcraftfree.online/guides/urdu-ocr-extract-text/
+- [PDF Guides: Forms, Compression, OCR & Conversion](https://pdfcraftfree.online/guides/): Practical guides for online forms and documents: photo under 50 KB, compress and merge PDFs, Urdu OCR, and PDF to Word without upload.
+- [Photo Size Reducer: Photo Under 50 KB for Forms](https://pdfcraftfree.online/guides/photo-size-under-50kb/): Reduce a photo or signature to under 50 KB — or exactly 20, 100 or 200 KB — for job and admission forms. Free, in your browser, no upload.
+- [Compress PDF Under 2 MB or 200 KB for Online Forms](https://pdfcraftfree.online/guides/compress-pdf-for-online-forms/): Compress a PDF to fit portal limits like 2 MB or 200 KB, free in your browser with no upload. Honest steps, settings and quality trade-offs.
+- [Merge PDF for Job Applications: Degree, CNIC & More](https://pdfcraftfree.online/guides/merge-pdf-for-job-applications/): Merge degree, transcript and CNIC PDFs into one file for a job application — in the right order, free, in your browser, with no upload.
+- [Urdu OCR Online Free: Extract Text From Urdu Images](https://pdfcraftfree.online/guides/urdu-ocr-extract-text/): Extract editable Urdu text from images and scanned PDFs with free Urdu OCR in your browser — no upload. Steps, accuracy tips and honest limits.
+- [PDF to Word Free Without Upload: An Honest Guide](https://pdfcraftfree.online/guides/pdf-to-word-free-no-upload/): Convert PDF to editable Word (DOCX) free without uploading your file. What carries over, what does not, and when an upload converter may suit better.
+- [HEIC to JPG on Windows: Open iPhone Photos Free](https://pdfcraftfree.online/guides/heic-to-jpg-on-windows/): iPhone HEIC photos showing blank on Windows 10 or 11? Convert HEIC to JPG free in your browser, no upload — or fix it in iPhone settings.
+- [Passport & CNIC Photo Size Pakistan: FPSC PPSC DGIP](https://pdfcraftfree.online/guides/passport-cnic-photo-size-pakistan/): Official photo size limits for FPSC (under 30 KB), PPSC (60 KB), DGIP passport (20 KB, 35x45mm) and NTS — verified 27 Dec 2026, with free tools to fit them.
 
-- [HEIC to JPG on Windows](https://pdfcraftfree.online/guides/heic-to-jpg-on-windows/): why iPhone HEIC photos show blank on Windows 10/11, convert free in-browser (one at a time, no upload), iPhone Transfer/Most Compatible settings.
-- [Passport & CNIC photo size in Pakistan](https://pdfcraftfree.online/guides/passport-cnic-photo-size-pakistan/): official FPSC (<30 KB), PPSC (60 KB), DGIP passport (20 KB, 35x45mm) and NTS photo limits, verified 27 Dec 2026.
-
-## Honest limits
-- Processing happens in the browser, so very large files depend on your device memory.
-- OCR accuracy depends on scan quality; language data may be fetched by your browser when OCR is used.
-- Converted documents may need formatting checks before official submission.
-
-## Legal
-- https://pdfcraftfree.online/about/
-- https://pdfcraftfree.online/contact/
-- https://pdfcraftfree.online/privacy/
-- https://pdfcraftfree.online/terms/
-- https://pdfcraftfree.online/cookies/
-- https://pdfcraftfree.online/disclaimer/
+## Optional
+- [About PDFCraftFree — Free PDF Tools, No Upload](https://pdfcraftfree.online/about/): PDFCraftFree is a free collection of 27 PDF, image and OCR tools that run entirely in your browser — no upload, no signup, no watermark, no daily limit.
+- [Contact PDFCraftFree — Questions & Feedback](https://pdfcraftfree.online/contact/): Contact PDFCraftFree by email with questions, feedback or a tool that is not working as expected. We read every message about our free browser tools.
+- [Privacy Policy | PDFCraftFree — No Upload, Ever](https://pdfcraftfree.online/privacy/): How PDFCraftFree handles your files, cookies and advertising. Tools run in your browser and files are never uploaded, stored or logged by us.
+- [Terms of Use | PDFCraftFree — Free Browser PDF Tools](https://pdfcraftfree.online/terms/): The terms for using PDFCraftFree free browser-based PDF, image and OCR tools — no signup, no upload, and results you should check before official use.
+- [Cookie Policy | PDFCraftFree — Analytics & Ads Cookies](https://pdfcraftfree.online/cookies/): Which cookies PDFCraftFree uses, including analytics and advertising cookies from Google, what they do, and how to control or opt out of them.
+- [Disclaimer | PDFCraftFree — Check Results Before Use](https://pdfcraftfree.online/disclaimer/): Please check results from PDFCraftFree tools before official use. OCR, compression and conversion results vary with the quality of your input file.
+- [Sitemap](https://pdfcraftfree.online/sitemap.xml): All 42 indexable URLs with last-modified dates.
