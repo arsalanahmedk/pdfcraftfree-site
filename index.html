@@ -41,6 +41,20 @@
       "description": "PDFCraftFree provides 27 free PDF, image and OCR tools that run entirely in the visitor's browser — no signup, no upload, no watermark and no file limits.",
       "logo": "https://pdfcraftfree.online/assets/og-image.png",
       "email": "contact@pdfcraftfree.online",
+      "sameAs": [
+        "https://github.com/arsalanahmedk",
+        "https://portfolio-arsal-devs.vercel.app/",
+        "https://www.linkedin.com/in/arsalan-ahmed-khan-b4a9a2310"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Arsalan Ahmed Khan",
+        "sameAs": [
+          "https://github.com/arsalanahmedk",
+          "https://portfolio-arsal-devs.vercel.app/",
+          "https://www.linkedin.com/in/arsalan-ahmed-khan-b4a9a2310"
+        ]
+      },
       "contactPoint": {
         "@type": "ContactPoint",
         "email": "contact@pdfcraftfree.online",
@@ -215,7 +229,7 @@
      They are NOT loaded upfront: the app script lazy-loads only the engine(s) a
      tool needs, when that tool is opened (see ensureLibs / TOOL_LIBS below), so
      the homepage ships no library bytes. -->
-<link rel="stylesheet" href="assets/glass.css?v=5">
+<link rel="stylesheet" href="assets/glass.css?v=6">
 <script>
 /* Theme: Light Glass is light-first — first-time visitors get light.
    A saved choice (localStorage "pcf-theme") wins. The system preference
@@ -224,7 +238,7 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#tools" data-scroll-tools>Skip to tools</a>
+<a class="skip" href="#homeView">Skip to content</a>
 <div class="mesh" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="grain" aria-hidden="true"></div>
 
@@ -307,7 +321,7 @@
   </div>
 </header>
 
-<main id="homeView">
+<main id="homeView" tabindex="-1">
 <section class="hero">
     <div class="container">
       <p class="badge glass rise"><i aria-hidden="true"></i>27 tools · 100% in your browser</p>
@@ -356,6 +370,21 @@
           <p class="doc-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Editable again</p>
         </div>
       </div>
+    </div>
+  </section>
+<section id="what-is" aria-labelledby="what-is-heading">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">In short</p>
+        <h2 id="what-is-heading">What is PDFCraftFree?</h2>
+        <p>PDFCraftFree is a free online PDF toolkit with 27 tools for merging, splitting, compressing and converting PDFs, Word, Excel, PowerPoint and images, plus OCR in 100+ languages. Every tool runs entirely in your browser, so your files are never uploaded, stored or seen by a server. There is no signup, no watermark and no file limit.</p>
+      </div>
+      <dl class="glossary glass">
+        <div><dt>Merge PDF</dt><dd>Combine two or more PDF files into one document, in the order you choose.</dd></div>
+        <div><dt>Compress PDF</dt><dd>Reduce a PDF file size so it fits upload limits on job and admission forms.</dd></div>
+        <div><dt>OCR</dt><dd>Optical character recognition — turn scanned pages and photos into editable text, including Urdu.</dd></div>
+        <div><dt>Photo size reducer</dt><dd>Shrink a photo or signature image to an exact size in KB for online forms.</dd></div>
+      </dl>
     </div>
   </section>
 <section id="tools" aria-labelledby="tools-heading" tabindex="-1">
