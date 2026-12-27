@@ -39,6 +39,8 @@
 - https://pdfcraftfree.online/guides/photo-size-under-50kb/
 - https://pdfcraftfree.online/guides/urdu-ocr-extract-text/
 
+- [Passport & CNIC photo size in Pakistan](https://pdfcraftfree.online/guides/passport-cnic-photo-size-pakistan/): official FPSC (<30 KB), PPSC (60 KB), DGIP passport (20 KB, 35x45mm) and NTS photo limits, verified 27 Dec 2026.
+
 ## Honest limits
 - Processing happens in the browser, so very large files depend on your device memory.
 - OCR accuracy depends on scan quality; language data may be fetched by your browser when OCR is used.

@@ -1033,3 +1033,6 @@ ol.steps,ul.points{padding-left:24px;display:grid;gap:8px;color:var(--muted);max
 .glossary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding:32px;border-radius:24px;margin-bottom:64px}
 .glossary dt{font-weight:800;margin-bottom:8px}
 .glossary dd{color:var(--muted);font-size:16px;line-height:1.6;margin:0}
+
+[data-theme="dark"] .field select option{background:#082036;color:#EAF6FF}
+.field select option{background:#FFFFFF;color:#0B2239}
