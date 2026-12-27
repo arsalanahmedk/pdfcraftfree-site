@@ -1036,3 +1036,12 @@ ol.steps,ul.points{padding-left:24px;display:grid;gap:8px;color:var(--muted);max
 
 [data-theme="dark"] .field select option{background:#082036;color:#EAF6FF}
 .field select option{background:#FFFFFF;color:#0B2239}
+
+/* de-ai-icons 2026-12-27: flat mono icon marks, no gradient chips/glow */
+.tile,#tools .card .tile,#workspace .tile,#process .tile,[data-theme="dark"] #tools .card .tile,[data-theme="dark"] #workspace .tile,[data-theme="dark"] #process .tile{background:var(--glass-soft);border:1px solid var(--line);box-shadow:none;border-radius:12px;color:var(--accent-deep)}
+#tools .card:hover .tile,#process .step:hover .tile{transform:none}
+#workspace .drop .tile{animation:none}
+#tools .card .cat,[data-theme="dark"] #tools .card .cat{background:transparent;border:1px solid var(--line);color:var(--muted)}
+#tools .card .open svg,#faq .qa-btn svg{background:transparent;border:1px solid var(--line)}
+.logo-mark{background:transparent!important;box-shadow:none!important;border:1px solid var(--line);color:var(--accent-deep)}
+.verify-strip .tick{display:none}

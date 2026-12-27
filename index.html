@@ -266,7 +266,7 @@
      They are NOT loaded upfront: the app script lazy-loads only the engine(s) a
      tool needs, when that tool is opened (see ensureLibs / TOOL_LIBS below), so
      the homepage ships no library bytes. -->
-<link rel="stylesheet" href="assets/glass.css?v=6">
+<link rel="stylesheet" href="assets/glass.css?v=7">
 <script>
 /* Theme: Light Glass is light-first — first-time visitors get light.
    A saved choice (localStorage "pcf-theme") wins. The system preference
@@ -657,10 +657,10 @@
 <aside class="verify-strip" aria-label="Privacy promise">
         <h3 id="how-to-verify-our-privacy-claim">How to verify our privacy claim</h3>
         <ul>
-          <li><span class="tick">✓</span><span>Open DevTools → <code>Network</code> tab, then use any tool. You will see <b>zero</b> uploads of your file.</span></li>
-          <li><span class="tick">✓</span><span>Every tool engine loads from this site when you open the tool — after that, the tool keeps working even with Wi-Fi off. Extra OCR language packs download once from the public Tesseract library — the pack, never your file.</span></li>
-          <li><span class="tick">✓</span><span>Sensitive documents — CNIC, bank statements, contracts — stay on your own phone or computer.</span></li>
-          <li><span class="tick">✓</span><span>No account, no email, no tracking of file names or contents. Ever.</span></li>
+          <li><span>Open DevTools → <code>Network</code> tab, then use any tool. You will see <b>zero</b> uploads of your file.</span></li>
+          <li><span>Every tool engine loads from this site when you open the tool — after that, the tool keeps working even with Wi-Fi off. Extra OCR language packs download once from the public Tesseract library — the pack, never your file.</span></li>
+          <li><span>Sensitive documents — CNIC, bank statements, contracts — stay on your own phone or computer.</span></li>
+          <li><span>No account, no email, no tracking of file names or contents. Ever.</span></li>
         </ul>
       </aside>
     </section>
@@ -1510,7 +1510,7 @@ async function addFiles(files){
   if (t.slug==='universal-converter' && state.files.length){
     populateUniFormats();
     const us = document.getElementById('uploadStatus');
-    if (us){ us.textContent = '✓ File ready: '+state.files[0].name+' ('+fmtBytes(state.files[0].size)+') — now choose a format below and press “Convert file”.'; us.classList.add('ready'); }
+    if (us){ us.textContent = 'File ready: '+state.files[0].name+' ('+fmtBytes(state.files[0].size)+') — now choose a format below and press “Convert file”.'; us.classList.add('ready'); }
   }
 }
 
@@ -2373,7 +2373,7 @@ function showTextOutput(text, dlName){
   extra.appendChild(ta);
   const row = document.createElement('div'); row.className='actions'; row.style.marginTop='10px';
   const copy = document.createElement('button'); copy.className='btn btn-ghost'; copy.textContent='Copy text';
-  copy.addEventListener('click', async ()=>{ try{ await navigator.clipboard.writeText(ta.value); copy.textContent='Copied ✓'; setTimeout(()=>copy.textContent='Copy text',1800);}catch(e){ ta.select(); document.execCommand('copy'); } });
+  copy.addEventListener('click', async ()=>{ try{ await navigator.clipboard.writeText(ta.value); copy.textContent='Copied'; setTimeout(()=>copy.textContent='Copy text',1800);}catch(e){ ta.select(); document.execCommand('copy'); } });
   const dl = document.createElement('button'); dl.className='btn btn-brand'; dl.textContent='Download .txt';
   dl.addEventListener('click', ()=>downloadBlob(new Blob([ta.value],{type:'text/plain'}), dlName));
   row.appendChild(copy); row.appendChild(dl); extra.appendChild(row);
